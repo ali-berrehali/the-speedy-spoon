@@ -1,0 +1,46 @@
+{
+ "about": {
+  "title": "About | The Speedy Spoon",
+  "description": "The Speedy Spoon shares quick & healthy dinner recipes for busy home cooks."
+ },
+ "contact": {
+  "title": "Contact | The Speedy Spoon",
+  "description": "Get in touch with The Speedy Spoon."
+ },
+ "privacy-policy": {
+  "title": "Privacy Policy | The Speedy Spoon",
+  "description": "Privacy policy for The Speedy Spoon."
+ },
+ "recipes/index": {
+  "title": "All Recipes | The Speedy Spoon",
+  "description": "Every quick & healthy dinner recipe from The Speedy Spoon — 15-minute dinners, crockpot meals, soups and more."
+ },
+ "search": {
+  "title": "Search Recipes | The Speedy Spoon",
+  "description": "Search every quick & healthy dinner recipe on The Speedy Spoon."
+ },
+ "categories/15-minute-dinners": {
+  "title": "15-Minute Dinners | The Speedy Spoon",
+  "description": "15-Minute Dinners recipes from The Speedy Spoon — quick & healthy dinners for busy home cooks."
+ },
+ "categories/crockpot-meals": {
+  "title": "Crockpot Meals | The Speedy Spoon",
+  "description": "Crockpot Meals recipes from The Speedy Spoon — quick & healthy dinners for busy home cooks."
+ },
+ "categories/high-protein-dinners": {
+  "title": "High-Protein Dinners | The Speedy Spoon",
+  "description": "High-Protein Dinners recipes from The Speedy Spoon — quick & healthy dinners for busy home cooks."
+ },
+ "categories/soup-recipes": {
+  "title": "Soup Recipes | The Speedy Spoon",
+  "description": "Soup Recipes recipes from The Speedy Spoon — quick & healthy dinners for busy home cooks."
+ },
+ "categories/breakfast-ideas": {
+  "title": "Breakfast Ideas | The Speedy Spoon",
+  "description": "Breakfast Ideas recipes from The Speedy Spoon — quick & healthy dinners for busy home cooks."
+ },
+ "categories/easy-dinner-recipes": {
+  "title": "Easy Dinner Recipes | The Speedy Spoon",
+  "description": "Easy Dinner Recipes recipes from The Speedy Spoon — quick & healthy dinners for busy home cooks."
+ }
+}

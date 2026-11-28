@@ -1,0 +1,408 @@
+[
+ {
+  "slug": "slow-cooker-pot-roast",
+  "title_tag": "Slow Cooker Pot Roast with Mashed Potatoes | The Speedy Spoon",
+  "meta_description": "Tender beef, rich gravy, and the easiest cozy Sunday dinner — the slow cooker does all the work.",
+  "category": "Crockpot Meals",
+  "h1": "Slow Cooker Pot Roast with Mashed Potatoes",
+  "lede": "Tender beef, rich gravy, and the easiest cozy Sunday dinner — the slow cooker does all the work.",
+  "image": "assets/pot-roast.jpg",
+  "facts": [
+   [
+    "20 mins",
+    "Prep"
+   ],
+   [
+    "8 hours",
+    "Cook"
+   ],
+   [
+    "8 hrs 20 mins",
+    "Total"
+   ],
+   [
+    "6 servings",
+    "Serves"
+   ],
+   [
+    "520 kcal",
+    "Calories"
+   ],
+   [
+    "42g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "3 lb beef chuck roast",
+   "1 1/2 tsp salt",
+   "1 tsp black pepper",
+   "1 tsp garlic powder",
+   "1 tsp onion powder",
+   "1/2 tsp paprika",
+   "2 tbsp olive oil",
+   "1 large onion, sliced",
+   "4 carrots, cut into chunks",
+   "3 cloves garlic, minced",
+   "2 cups beef broth",
+   "2 tbsp tomato paste",
+   "1 tbsp Worcestershire sauce",
+   "2 bay leaves",
+   "Fresh thyme sprigs",
+   "2 lb potatoes, peeled and cubed",
+   "4 tbsp butter",
+   "1/2 cup warm milk or cream"
+  ],
+  "steps": [
+   "Season the chuck roast all over with salt, pepper, garlic powder, onion powder and paprika.",
+   "Heat olive oil in a large skillet over medium-high heat and sear the roast 4-5 minutes per side until deeply browned.",
+   "Scatter the onion, carrots and garlic in the bottom of the slow cooker and set the seared roast on top.",
+   "Whisk the beef broth with tomato paste and Worcestershire sauce, pour over the roast, add bay leaves and thyme.",
+   "Cover and cook on LOW for 8 hours (or HIGH for 4-5 hours) until the beef shreds easily with a fork.",
+   "About 30 minutes before serving, boil the potatoes until tender, drain, and mash with butter and warm milk. Season with salt.",
+   "Lift the roast out, shred or slice it, and spoon the cooking juices over the top as gravy. Serve with the mashed potatoes."
+  ],
+  "tip_html": "<strong>Tip:</strong> Leftovers keep 4 days in the fridge and taste even better the next day — the gravy soaks right in.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Slow Cooker Pot Roast with Mashed Potatoes\", \"description\": \"Tender beef, rich gravy, and the easiest cozy Sunday dinner \\u2014 the slow cooker does all the work.\", \"image\": \"https://malother.github.io/the-speedy-spoon/assets/pot-roast.jpg\", \"recipeCategory\": \"Crockpot Meals\", \"prepTime\": \"20 mins\", \"cookTime\": \"8 hours\", \"totalTime\": \"8 hrs 20 mins\", \"recipeYield\": \"6 servings\", \"recipeIngredient\": [\"3 lb beef chuck roast\", \"1 1/2 tsp salt\", \"1 tsp black pepper\", \"1 tsp garlic powder\", \"1 tsp onion powder\", \"1/2 tsp paprika\", \"2 tbsp olive oil\", \"1 large onion, sliced\", \"4 carrots, cut into chunks\", \"3 cloves garlic, minced\", \"2 cups beef broth\", \"2 tbsp tomato paste\", \"1 tbsp Worcestershire sauce\", \"2 bay leaves\", \"Fresh thyme sprigs\", \"2 lb potatoes, peeled and cubed\", \"4 tbsp butter\", \"1/2 cup warm milk or cream\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Season the chuck roast all over with salt, pepper, garlic powder, onion powder and paprika.\"}, {\"@type\": \"HowToStep\", \"text\": \"Heat olive oil in a large skillet over medium-high heat and sear the roast 4-5 minutes per side until deeply browned.\"}, {\"@type\": \"HowToStep\", \"text\": \"Scatter the onion, carrots and garlic in the bottom of the slow cooker and set the seared roast on top.\"}, {\"@type\": \"HowToStep\", \"text\": \"Whisk the beef broth with tomato paste and Worcestershire sauce, pour over the roast, add bay leaves and thyme.\"}, {\"@type\": \"HowToStep\", \"text\": \"Cover and cook on LOW for 8 hours (or HIGH for 4-5 hours) until the beef shreds easily with a fork.\"}, {\"@type\": \"HowToStep\", \"text\": \"About 30 minutes before serving, boil the potatoes until tender, drain, and mash with butter and warm milk. Season with salt.\"}, {\"@type\": \"HowToStep\", \"text\": \"Lift the roast out, shred or slice it, and spoon the cooking juices over the top as gravy. Serve with the mashed potatoes.\"}]}",
+  "card": {
+   "title": "Slow Cooker Pot Roast with Mashed Potatoes",
+   "desc": "Tender beef, rich gravy, and the easiest cozy Sunday dinner — the slow cooker does all the work.",
+   "total": "8 hrs 20 mins",
+   "serves": "6 servings",
+   "cal": "520 kcal"
+  }
+ },
+ {
+  "slug": "15-minute-pizza-beans",
+  "title_tag": "15-Minute Pizza Beans | The Speedy Spoon",
+  "meta_description": "White beans, marinara, mozzarella and pepperoni, baked until bubbly — a quick dinner that tastes like pizza night.",
+  "category": "15-Minute Dinners",
+  "h1": "15-Minute Pizza Beans",
+  "lede": "White beans, marinara, mozzarella and pepperoni, baked until bubbly — a quick dinner that tastes like pizza night.",
+  "image": "assets/pizza-beans.jpg",
+  "facts": [
+   [
+    "5 mins",
+    "Prep"
+   ],
+   [
+    "10 mins",
+    "Cook"
+   ],
+   [
+    "15 mins",
+    "Total"
+   ],
+   [
+    "4 servings",
+    "Serves"
+   ],
+   [
+    "380 kcal",
+    "Calories"
+   ],
+   [
+    "21g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "2 cans (15 oz each) white beans (cannellini), drained and rinsed",
+   "1 cup marinara sauce",
+   "1 tsp Italian seasoning",
+   "1/2 tsp garlic powder",
+   "Pinch of red pepper flakes",
+   "1 1/2 cups shredded mozzarella",
+   "1/2 cup mini pepperoni",
+   "4 slices sourdough bread, toasted",
+   "Fresh basil leaves, to serve",
+   "1 tbsp olive oil"
+  ],
+  "steps": [
+   "Heat olive oil in an oven-safe skillet over medium heat. Add the beans, marinara, Italian seasoning, garlic powder and pepper flakes.",
+   "Simmer 3-4 minutes, stirring gently, until the beans are hot and saucy.",
+   "Sprinkle the mozzarella and mini pepperoni evenly over the top.",
+   "Broil 2-3 minutes until the cheese is melted, bubbly and lightly golden at the edges. Watch it closely — it goes fast.",
+   "Spoon generously over toasted sourdough and finish with torn basil."
+  ],
+  "tip_html": "<strong>Tip:</strong> Swap the pepperoni for mushrooms or bell pepper to make it vegetarian — it works just as well.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"15-Minute Pizza Beans\", \"description\": \"White beans, marinara, mozzarella and pepperoni, baked until bubbly \\u2014 a quick dinner that tastes like pizza night.\", \"image\": \"https://malother.github.io/the-speedy-spoon/assets/pizza-beans.jpg\", \"recipeCategory\": \"15-Minute Dinners\", \"prepTime\": \"5 mins\", \"cookTime\": \"10 mins\", \"totalTime\": \"15 mins\", \"recipeYield\": \"4 servings\", \"recipeIngredient\": [\"2 cans (15 oz each) white beans (cannellini), drained and rinsed\", \"1 cup marinara sauce\", \"1 tsp Italian seasoning\", \"1/2 tsp garlic powder\", \"Pinch of red pepper flakes\", \"1 1/2 cups shredded mozzarella\", \"1/2 cup mini pepperoni\", \"4 slices sourdough bread, toasted\", \"Fresh basil leaves, to serve\", \"1 tbsp olive oil\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Heat olive oil in an oven-safe skillet over medium heat. Add the beans, marinara, Italian seasoning, garlic powder and pepper flakes.\"}, {\"@type\": \"HowToStep\", \"text\": \"Simmer 3-4 minutes, stirring gently, until the beans are hot and saucy.\"}, {\"@type\": \"HowToStep\", \"text\": \"Sprinkle the mozzarella and mini pepperoni evenly over the top.\"}, {\"@type\": \"HowToStep\", \"text\": \"Broil 2-3 minutes until the cheese is melted, bubbly and lightly golden at the edges. Watch it closely \\u2014 it goes fast.\"}, {\"@type\": \"HowToStep\", \"text\": \"Spoon generously over toasted sourdough and finish with torn basil.\"}]}",
+  "card": {
+   "title": "15-Minute Pizza Beans",
+   "desc": "White beans, marinara, mozzarella and pepperoni, baked until bubbly — a quick dinner that tastes like pizza night.",
+   "total": "15 mins",
+   "serves": "4 servings",
+   "cal": "380 kcal"
+  }
+ },
+ {
+  "slug": "honey-bbq-chicken-garlic-parmesan-potatoes",
+  "title_tag": "High Protein Honey BBQ Chicken & Garlic Parmesan Potatoes | The Speedy Spoon",
+  "meta_description": "Juicy honey BBQ chicken with crispy garlic parmesan potatoes — 55g of protein per serving, zero boring diet food.",
+  "category": "High-Protein Dinners",
+  "h1": "High Protein Honey BBQ Chicken & Garlic Parmesan Potatoes",
+  "lede": "Juicy honey BBQ chicken with crispy garlic parmesan potatoes — 55g of protein per serving, zero boring diet food.",
+  "image": "assets/chicken-potatoes.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "25 mins",
+    "Cook"
+   ],
+   [
+    "35 mins",
+    "Total"
+   ],
+   [
+    "4 servings",
+    "Serves"
+   ],
+   [
+    "540 kcal",
+    "Calories"
+   ],
+   [
+    "55g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "1 1/2 lb chicken breast",
+   "1 tsp salt",
+   "1/2 tsp black pepper",
+   "1 tsp paprika",
+   "1 tsp garlic powder",
+   "1/3 cup BBQ sauce",
+   "2 tbsp honey",
+   "1 tbsp soy sauce",
+   "1 1/2 lb baby potatoes, halved",
+   "3 tbsp olive oil",
+   "4 cloves garlic, minced",
+   "1/3 cup grated parmesan",
+   "Fresh parsley, chopped"
+  ],
+  "steps": [
+   "Heat the oven to 425°F (220°C). Toss the potatoes with 2 tbsp olive oil, salt and pepper and spread on a sheet pan. Roast 20 minutes.",
+   "Meanwhile season the chicken with salt, pepper, paprika and garlic powder.",
+   "Sear the chicken in a hot oiled skillet 5-6 minutes per side until golden and cooked through.",
+   "Whisk BBQ sauce, honey and soy sauce, pour over the chicken and simmer 2 minutes until sticky and glazed. Slice.",
+   "Toss the hot roasted potatoes with minced garlic, parmesan and parsley. Serve alongside the sliced chicken with extra glaze spooned over."
+  ],
+  "tip_html": "<strong>Tip:</strong> Use a meat thermometer — pull the chicken at 165°F (74°C) so it stays juicy.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"High Protein Honey BBQ Chicken & Garlic Parmesan Potatoes\", \"description\": \"Juicy honey BBQ chicken with crispy garlic parmesan potatoes \\u2014 55g of protein per serving, zero boring diet food.\", \"image\": \"https://malother.github.io/the-speedy-spoon/assets/chicken-potatoes.jpg\", \"recipeCategory\": \"High-Protein Dinners\", \"prepTime\": \"10 mins\", \"cookTime\": \"25 mins\", \"totalTime\": \"35 mins\", \"recipeYield\": \"4 servings\", \"recipeIngredient\": [\"1 1/2 lb chicken breast\", \"1 tsp salt\", \"1/2 tsp black pepper\", \"1 tsp paprika\", \"1 tsp garlic powder\", \"1/3 cup BBQ sauce\", \"2 tbsp honey\", \"1 tbsp soy sauce\", \"1 1/2 lb baby potatoes, halved\", \"3 tbsp olive oil\", \"4 cloves garlic, minced\", \"1/3 cup grated parmesan\", \"Fresh parsley, chopped\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Heat the oven to 425\\u00b0F (220\\u00b0C). Toss the potatoes with 2 tbsp olive oil, salt and pepper and spread on a sheet pan. Roast 20 minutes.\"}, {\"@type\": \"HowToStep\", \"text\": \"Meanwhile season the chicken with salt, pepper, paprika and garlic powder.\"}, {\"@type\": \"HowToStep\", \"text\": \"Sear the chicken in a hot oiled skillet 5-6 minutes per side until golden and cooked through.\"}, {\"@type\": \"HowToStep\", \"text\": \"Whisk BBQ sauce, honey and soy sauce, pour over the chicken and simmer 2 minutes until sticky and glazed. Slice.\"}, {\"@type\": \"HowToStep\", \"text\": \"Toss the hot roasted potatoes with minced garlic, parmesan and parsley. Serve alongside the sliced chicken with extra glaze spooned over.\"}]}",
+  "card": {
+   "title": "High Protein Honey BBQ Chicken & Garlic Parmesan Potatoes",
+   "desc": "Juicy honey BBQ chicken with crispy garlic parmesan potatoes — 55g of protein per serving, zero boring diet food.",
+   "total": "35 mins",
+   "serves": "4 servings",
+   "cal": "540 kcal"
+  }
+ },
+ {
+  "slug": "creamy-chicken-gnocchi-soup",
+  "title_tag": "Creamy Chicken Gnocchi Soup | The Speedy Spoon",
+  "meta_description": "A cozy one-pot soup with tender chicken, pillowy gnocchi and a silky cream broth. On the table in 35 minutes.",
+  "category": "Soup Recipes",
+  "h1": "Creamy Chicken Gnocchi Soup",
+  "lede": "A cozy one-pot soup with tender chicken, pillowy gnocchi and a silky cream broth. On the table in 35 minutes.",
+  "image": "assets/gnocchi-soup.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "25 mins",
+    "Cook"
+   ],
+   [
+    "35 mins",
+    "Total"
+   ],
+   [
+    "6 servings",
+    "Serves"
+   ],
+   [
+    "410 kcal",
+    "Calories"
+   ],
+   [
+    "28g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "1 lb chicken breast",
+   "1 tbsp olive oil",
+   "1 onion, diced",
+   "3 carrots, sliced",
+   "3 celery stalks, sliced",
+   "4 cloves garlic, minced",
+   "6 cups chicken broth",
+   "1 lb potato gnocchi",
+   "1 cup heavy cream",
+   "2 cups fresh spinach",
+   "1 tsp Italian seasoning",
+   "Salt and black pepper, to taste",
+   "Grated parmesan, to serve"
+  ],
+  "steps": [
+   "Heat olive oil in a large pot over medium heat. Add onion, carrots and celery and cook 5 minutes until softened.",
+   "Stir in garlic and Italian seasoning and cook 30 seconds until fragrant.",
+   "Pour in the broth, add the chicken breasts, and simmer 12-15 minutes until the chicken is cooked through.",
+   "Remove the chicken, shred it with two forks, and return it to the pot.",
+   "Stir in the gnocchi and cook 3 minutes until they float to the top.",
+   "Turn the heat to low, stir in the cream and spinach, and cook 2 more minutes until the spinach wilts. Season and serve with parmesan."
+  ],
+  "tip_html": "<strong>Tip:</strong> The soup thickens as it sits — add a splash of broth when reheating.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Creamy Chicken Gnocchi Soup\", \"description\": \"A cozy one-pot soup with tender chicken, pillowy gnocchi and a silky cream broth. On the table in 35 minutes.\", \"image\": \"https://malother.github.io/the-speedy-spoon/assets/gnocchi-soup.jpg\", \"recipeCategory\": \"Soup Recipes\", \"prepTime\": \"10 mins\", \"cookTime\": \"25 mins\", \"totalTime\": \"35 mins\", \"recipeYield\": \"6 servings\", \"recipeIngredient\": [\"1 lb chicken breast\", \"1 tbsp olive oil\", \"1 onion, diced\", \"3 carrots, sliced\", \"3 celery stalks, sliced\", \"4 cloves garlic, minced\", \"6 cups chicken broth\", \"1 lb potato gnocchi\", \"1 cup heavy cream\", \"2 cups fresh spinach\", \"1 tsp Italian seasoning\", \"Salt and black pepper, to taste\", \"Grated parmesan, to serve\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Heat olive oil in a large pot over medium heat. Add onion, carrots and celery and cook 5 minutes until softened.\"}, {\"@type\": \"HowToStep\", \"text\": \"Stir in garlic and Italian seasoning and cook 30 seconds until fragrant.\"}, {\"@type\": \"HowToStep\", \"text\": \"Pour in the broth, add the chicken breasts, and simmer 12-15 minutes until the chicken is cooked through.\"}, {\"@type\": \"HowToStep\", \"text\": \"Remove the chicken, shred it with two forks, and return it to the pot.\"}, {\"@type\": \"HowToStep\", \"text\": \"Stir in the gnocchi and cook 3 minutes until they float to the top.\"}, {\"@type\": \"HowToStep\", \"text\": \"Turn the heat to low, stir in the cream and spinach, and cook 2 more minutes until the spinach wilts. Season and serve with parmesan.\"}]}",
+  "card": {
+   "title": "Creamy Chicken Gnocchi Soup",
+   "desc": "A cozy one-pot soup with tender chicken, pillowy gnocchi and a silky cream broth. On the table in 35 minutes.",
+   "total": "35 mins",
+   "serves": "6 servings",
+   "cal": "410 kcal"
+  }
+ },
+ {
+  "slug": "pumpkin-cream-cheese-muffins",
+  "title_tag": "Pumpkin Cream Cheese Muffins | The Speedy Spoon",
+  "meta_description": "Soft pumpkin muffins with a sweet cream cheese center and a buttery streusel top — the taste of fall mornings.",
+  "category": "Breakfast Ideas",
+  "h1": "Pumpkin Cream Cheese Muffins",
+  "lede": "Soft pumpkin muffins with a sweet cream cheese center and a buttery streusel top — the taste of fall mornings.",
+  "image": "assets/pumpkin-muffins.jpg",
+  "facts": [
+   [
+    "15 mins",
+    "Prep"
+   ],
+   [
+    "22 mins",
+    "Cook"
+   ],
+   [
+    "37 mins",
+    "Total"
+   ],
+   [
+    "12 muffins",
+    "Serves"
+   ],
+   [
+    "290 kcal",
+    "Calories"
+   ],
+   [
+    "5g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "1 3/4 cups all-purpose flour",
+   "1 tsp baking soda",
+   "1/2 tsp salt",
+   "1 1/2 tsp pumpkin pie spice",
+   "1 cup pumpkin puree",
+   "1/2 cup vegetable oil",
+   "2 eggs",
+   "3/4 cup sugar",
+   "1/4 cup brown sugar",
+   "1 tsp vanilla extract",
+   "4 oz cream cheese, softened",
+   "2 tbsp sugar",
+   "1/2 tsp vanilla extract",
+   "1/4 cup flour",
+   "2 tbsp brown sugar",
+   "2 tbsp cold butter, cubed"
+  ],
+  "steps": [
+   "Heat the oven to 350°F (175°C) and line a 12-cup muffin pan.",
+   "Whisk flour, baking soda, salt and pumpkin pie spice in a bowl.",
+   "In another bowl whisk pumpkin puree, oil, eggs, both sugars and vanilla until smooth.",
+   "Fold the dry ingredients into the wet until just combined — do not overmix.",
+   "Beat the cream cheese with 2 tbsp sugar and vanilla until smooth.",
+   "Fill each muffin cup two-thirds full with batter, spoon a dollop of cream cheese filling in the center, and top with a little more batter.",
+   "Rub the streusel flour, brown sugar and cold butter together until crumbly and sprinkle over the tops. Bake 20-22 minutes until a toothpick comes out clean."
+  ],
+  "tip_html": "<strong>Tip:</strong> Cool 10 minutes in the pan before moving to a rack — the cream cheese center sets as they cool.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Pumpkin Cream Cheese Muffins\", \"description\": \"Soft pumpkin muffins with a sweet cream cheese center and a buttery streusel top \\u2014 the taste of fall mornings.\", \"image\": \"https://malother.github.io/the-speedy-spoon/assets/pumpkin-muffins.jpg\", \"recipeCategory\": \"Breakfast Ideas\", \"prepTime\": \"15 mins\", \"cookTime\": \"22 mins\", \"totalTime\": \"37 mins\", \"recipeYield\": \"12 muffins\", \"recipeIngredient\": [\"1 3/4 cups all-purpose flour\", \"1 tsp baking soda\", \"1/2 tsp salt\", \"1 1/2 tsp pumpkin pie spice\", \"1 cup pumpkin puree\", \"1/2 cup vegetable oil\", \"2 eggs\", \"3/4 cup sugar\", \"1/4 cup brown sugar\", \"1 tsp vanilla extract\", \"4 oz cream cheese, softened\", \"2 tbsp sugar\", \"1/2 tsp vanilla extract\", \"1/4 cup flour\", \"2 tbsp brown sugar\", \"2 tbsp cold butter, cubed\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Heat the oven to 350\\u00b0F (175\\u00b0C) and line a 12-cup muffin pan.\"}, {\"@type\": \"HowToStep\", \"text\": \"Whisk flour, baking soda, salt and pumpkin pie spice in a bowl.\"}, {\"@type\": \"HowToStep\", \"text\": \"In another bowl whisk pumpkin puree, oil, eggs, both sugars and vanilla until smooth.\"}, {\"@type\": \"HowToStep\", \"text\": \"Fold the dry ingredients into the wet until just combined \\u2014 do not overmix.\"}, {\"@type\": \"HowToStep\", \"text\": \"Beat the cream cheese with 2 tbsp sugar and vanilla until smooth.\"}, {\"@type\": \"HowToStep\", \"text\": \"Fill each muffin cup two-thirds full with batter, spoon a dollop of cream cheese filling in the center, and top with a little more batter.\"}, {\"@type\": \"HowToStep\", \"text\": \"Rub the streusel flour, brown sugar and cold butter together until crumbly and sprinkle over the tops. Bake 20-22 minutes until a toothpick comes out clean.\"}]}",
+  "card": {
+   "title": "Pumpkin Cream Cheese Muffins",
+   "desc": "Soft pumpkin muffins with a sweet cream cheese center and a buttery streusel top — the taste of fall mornings.",
+   "total": "37 mins",
+   "serves": "12 muffins",
+   "cal": "290 kcal"
+  }
+ },
+ {
+  "slug": "creamy-tomato-soup-grilled-cheese",
+  "title_tag": "Creamy Tomato Soup & Grilled Cheese | The Speedy Spoon",
+  "meta_description": "Silky tomato soup with a golden, gooey cheddar grilled cheese for dipping. The comfort-food duo that never fails.",
+  "category": "Easy Dinner Recipes",
+  "h1": "Creamy Tomato Soup & Grilled Cheese",
+  "lede": "Silky tomato soup with a golden, gooey cheddar grilled cheese for dipping. The comfort-food duo that never fails.",
+  "image": "assets/tomato-soup.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "25 mins",
+    "Cook"
+   ],
+   [
+    "35 mins",
+    "Total"
+   ],
+   [
+    "4 servings",
+    "Serves"
+   ],
+   [
+    "480 kcal",
+    "Calories"
+   ],
+   [
+    "18g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "2 tbsp butter",
+   "1 onion, diced",
+   "3 cloves garlic, minced",
+   "2 cans (28 oz each) crushed tomatoes",
+   "1 cup vegetable or chicken broth",
+   "1 tsp sugar",
+   "1/2 cup heavy cream",
+   "Fresh basil leaves",
+   "Salt and black pepper, to taste",
+   "8 slices sourdough bread",
+   "2 cups shredded cheddar cheese",
+   "Butter, for the sandwiches"
+  ],
+  "steps": [
+   "Melt butter in a large pot over medium heat. Cook the onion 5 minutes until soft, then add garlic for 30 seconds.",
+   "Add crushed tomatoes, broth and sugar. Simmer 15 minutes.",
+   "Blend the soup until silky smooth with an immersion blender (or in batches in a regular blender).",
+   "Stir in the cream, season with salt and pepper, and keep warm over low heat.",
+   "Butter the outside of each bread slice, fill with cheddar, and grill in a skillet over medium heat 3-4 minutes per side until golden and melted.",
+   "Cut the sandwiches in half and serve with the hot soup and fresh basil."
+  ],
+  "tip_html": "<strong>Tip:</strong> A pinch of sugar balances the acidity of the tomatoes — don't skip it.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Creamy Tomato Soup & Grilled Cheese\", \"description\": \"Silky tomato soup with a golden, gooey cheddar grilled cheese for dipping. The comfort-food duo that never fails.\", \"image\": \"https://malother.github.io/the-speedy-spoon/assets/tomato-soup.jpg\", \"recipeCategory\": \"Easy Dinner Recipes\", \"prepTime\": \"10 mins\", \"cookTime\": \"25 mins\", \"totalTime\": \"35 mins\", \"recipeYield\": \"4 servings\", \"recipeIngredient\": [\"2 tbsp butter\", \"1 onion, diced\", \"3 cloves garlic, minced\", \"2 cans (28 oz each) crushed tomatoes\", \"1 cup vegetable or chicken broth\", \"1 tsp sugar\", \"1/2 cup heavy cream\", \"Fresh basil leaves\", \"Salt and black pepper, to taste\", \"8 slices sourdough bread\", \"2 cups shredded cheddar cheese\", \"Butter, for the sandwiches\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Melt butter in a large pot over medium heat. Cook the onion 5 minutes until soft, then add garlic for 30 seconds.\"}, {\"@type\": \"HowToStep\", \"text\": \"Add crushed tomatoes, broth and sugar. Simmer 15 minutes.\"}, {\"@type\": \"HowToStep\", \"text\": \"Blend the soup until silky smooth with an immersion blender (or in batches in a regular blender).\"}, {\"@type\": \"HowToStep\", \"text\": \"Stir in the cream, season with salt and pepper, and keep warm over low heat.\"}, {\"@type\": \"HowToStep\", \"text\": \"Butter the outside of each bread slice, fill with cheddar, and grill in a skillet over medium heat 3-4 minutes per side until golden and melted.\"}, {\"@type\": \"HowToStep\", \"text\": \"Cut the sandwiches in half and serve with the hot soup and fresh basil.\"}]}",
+  "card": {
+   "title": "Creamy Tomato Soup & Grilled Cheese",
+   "desc": "Silky tomato soup with a golden, gooey cheddar grilled cheese for dipping. The comfort-food duo that never fails.",
+   "total": "35 mins",
+   "serves": "4 servings",
+   "cal": "480 kcal"
+  }
+ }
+]
