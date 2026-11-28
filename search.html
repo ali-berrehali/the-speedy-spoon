@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search Recipes | The Speedy Spoon</title>
+<meta name="description" content="Search every quick & healthy dinner recipe on The Speedy Spoon.">
+<link rel="canonical" href="https://malother.github.io/the-speedy-spoon/search.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Search Recipes | The Speedy Spoon">
+<meta property="og:description" content="Search every quick & healthy dinner recipe on The Speedy Spoon.">
+<meta property="og:url" content="https://malother.github.io/the-speedy-spoon/search.html">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Search Recipes | The Speedy Spoon">
+<meta name="twitter:description" content="Search every quick & healthy dinner recipe on The Speedy Spoon.">
+
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="assets/logo.png">
+</head>
+<body>
+<header class="site"><div class="header-inner">
+<a href="index.html"><img class="logo" src="assets/logo.png" alt="The Speedy Spoon logo"></a>
+<div><a class="brand" href="index.html">The <span>Speedy</span> Spoon</a>
+<div class="tagline">Quick &amp; healthy dinners for busy home cooks</div></div>
+<nav><a href="index.html">Home</a><a href="recipes/index.html">Recipes</a><a href="search.html">Search</a><a href="about.html">About</a></nav>
+</div></header>
+
+<div class="wrap page"><h1>Search recipes</h1>
+<p>Type an ingredient or a dish — try "chicken", "soup" or "15-minute".</p>
+<div class="search-box"><input id="q" type="search" placeholder="Search recipes..." autocomplete="off"></div>
+<div id="results" class="grid"></div>
+<p id="empty" class="sub" style="display:none">No recipes match that search yet — try another word.</p>
+</div>
+<script>
+var DATA=[];
+function render(list){
+  var box=document.getElementById('results');
+  document.getElementById('empty').style.display=list.length?'none':'block';
+  box.innerHTML=list.map(function(r){
+    return '<article class="card"><a href="'+r.url+'"><img loading="lazy" src="'+r.img+'" alt="'+r.title+'"></a><div class="card-body"><span class="cat">'+r.cat+'</span><h3><a href="'+r.url+'">'+r.title+'</a></h3><p>'+r.desc+'</p><div class="meta"><b>'+r.total+'</b> &middot; '+r.serves+' &middot; '+r.cal+'</div></div></article>';
+  }).join('');
+}
+fetch('recipes.json').then(function(res){return res.json();}).then(function(d){DATA=d;render(DATA);});
+document.getElementById('q').addEventListener('input',function(){
+  var q=this.value.toLowerCase().trim();
+  if(!q){render(DATA);return;}
+  render(DATA.filter(function(r){return (r.title+' '+r.desc+' '+r.cat).toLowerCase().indexOf(q)>=0;}));
+});
+</script>
+
+<footer class="site"><div class="wrap"><div class="foot-grid">
+<div><strong>The Speedy Spoon</strong><br>Quick &amp; healthy dinners<br>for busy home cooks.</div>
+<div><strong>Explore</strong><br><a href="index.html">Home</a><br><a href="recipes/index.html">All recipes</a><br><a href="search.html">Search recipes</a></div>
+<div><strong>Follow</strong><br><a href="https://www.pinterest.com/the_speedy_spoon/">Pinterest — @the_speedy_spoon</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a></div>
+<div><strong>Legal</strong><br><a href="privacy-policy.html">Privacy Policy</a></div>
+</div><p style="text-align:center;margin-top:22px">&copy; 2026 The Speedy Spoon. All rights reserved.</p>
+</div></footer>
+</body>
+</html>
