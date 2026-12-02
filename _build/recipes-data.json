@@ -1,5 +1,71 @@
 [
  {
+  "slug": "street-corn-sweet-potato-bowl",
+  "title_tag": "Street Corn Sweet Potato Bowl | The Speedy Spoon",
+  "meta_description": "Smoky roasted sweet potatoes, charred corn, black beans and a creamy lime sauce — a street-corn-inspired bowl on the table in 35 minutes.",
+  "category": "Easy Dinner Recipes",
+  "h1": "Street Corn Sweet Potato Bowl",
+  "lede": "Smoky roasted sweet potatoes, charred corn, black beans and a creamy lime sauce — a street-corn-inspired bowl on the table in 35 minutes.",
+  "image": "assets/street-corn-sweet-potato-bowl.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "25 mins",
+    "Cook"
+   ],
+   [
+    "35 mins",
+    "Total"
+   ],
+   [
+    "4 servings",
+    "Serves"
+   ],
+   [
+    "460 kcal",
+    "Calories"
+   ],
+   [
+    "16g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "2 large sweet potatoes, peeled and cubed",
+   "2 cups corn kernels (fresh or frozen)",
+   "1 can (15 oz) black beans, drained and rinsed",
+   "1 tbsp olive oil",
+   "1 tsp smoked paprika",
+   "1 tsp ground cumin",
+   "1/2 tsp chili powder",
+   "1/2 cup sour cream or Greek yogurt",
+   "1 lime, juiced",
+   "1/2 cup crumbled cotija or feta",
+   "1/4 cup chopped fresh cilantro",
+   "Salt and black pepper, to taste"
+  ],
+  "steps": [
+   "Heat the oven to 425°F (220°C). Toss the sweet potatoes with olive oil, smoked paprika, cumin and chili powder, then spread on a baking sheet and roast 20-25 minutes until tender and crisp at the edges.",
+   "While the potatoes roast, char the corn in a dry skillet over medium-high heat 4-5 minutes, stirring now and then, until the kernels pop and brown.",
+   "Warm the black beans in a small pot with a pinch of cumin and salt, 3 minutes.",
+   "Whisk the sour cream with the lime juice and a pinch of salt to make the lime crema.",
+   "Build the bowls: sweet potatoes, black beans and charred corn, side by side.",
+   "Drizzle with lime crema, top with cotija and cilantro, and serve with extra lime wedges."
+  ],
+  "tip_html": "<strong>Tip:</strong> For extra smoky flavor, char the corn in a dry cast-iron skillet until the kernels pop and brown at the edges.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Street Corn Sweet Potato Bowl\", \"description\": \"Smoky roasted sweet potatoes, charred corn, black beans and a creamy lime sauce \\u2014 a street-corn-inspired bowl on the table in 35 minutes.\", \"image\": \"https://malother.github.io/the-speedy-spoon/assets/street-corn-sweet-potato-bowl.jpg\", \"recipeCategory\": \"Easy Dinner Recipes\", \"prepTime\": \"PT10M\", \"cookTime\": \"PT25M\", \"totalTime\": \"PT35M\", \"recipeYield\": \"4 servings\", \"recipeIngredient\": [\"2 large sweet potatoes, peeled and cubed\", \"2 cups corn kernels (fresh or frozen)\", \"1 can (15 oz) black beans, drained and rinsed\", \"1 tbsp olive oil\", \"1 tsp smoked paprika\", \"1 tsp ground cumin\", \"1/2 tsp chili powder\", \"1/2 cup sour cream or Greek yogurt\", \"1 lime, juiced\", \"1/2 cup crumbled cotija or feta\", \"1/4 cup chopped fresh cilantro\", \"Salt and black pepper, to taste\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Heat the oven to 425\\u00b0F (220\\u00b0C). Toss the sweet potatoes with olive oil, smoked paprika, cumin and chili powder, then spread on a baking sheet and roast 20-25 minutes until tender and crisp at the edges.\"}, {\"@type\": \"HowToStep\", \"text\": \"While the potatoes roast, char the corn in a dry skillet over medium-high heat 4-5 minutes, stirring now and then, until the kernels pop and brown.\"}, {\"@type\": \"HowToStep\", \"text\": \"Warm the black beans in a small pot with a pinch of cumin and salt, 3 minutes.\"}, {\"@type\": \"HowToStep\", \"text\": \"Whisk the sour cream with the lime juice and a pinch of salt to make the lime crema.\"}, {\"@type\": \"HowToStep\", \"text\": \"Build the bowls: sweet potatoes, black beans and charred corn, side by side.\"}, {\"@type\": \"HowToStep\", \"text\": \"Drizzle with lime crema, top with cotija and cilantro, and serve with extra lime wedges.\"}]}",
+  "card": {
+   "title": "Street Corn Sweet Potato Bowl",
+   "desc": "Smoky roasted sweet potatoes, charred corn, black beans and a creamy lime sauce — a street-corn-inspired bowl on the table in 35 minutes.",
+   "total": "35 mins",
+   "serves": "4 servings",
+   "cal": "460 kcal"
+  }
+ },
+{
   "slug": "slow-cooker-pot-roast",
   "title_tag": "Slow Cooker Pot Roast with Mashed Potatoes | The Speedy Spoon",
   "meta_description": "Tender beef, rich gravy, and the easiest cozy Sunday dinner — the slow cooker does all the work.",
