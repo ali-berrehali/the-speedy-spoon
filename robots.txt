@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://malother.github.io/the-speedy-spoon/sitemap.xml
+Sitemap: https://ali-berrehali.github.io/the-speedy-spoon/sitemap.xml

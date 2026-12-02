@@ -13,4 +13,4 @@ Images: originals stay in `assets/*.jpg` (used for Open Graph, Pinterest and JSO
 
 Ad slots: search the HTML for `AdSense slot` — each empty slot has a comment saying where the ad unit code goes. No ad code is loaded.
 
-Canonical URLs use https://malother.github.io/the-speedy-spoon/ (the `SITE` constant in build.py). Change it there when the custom domain goes live.
+Canonical URLs use https://ali-berrehali.github.io/the-speedy-spoon/ (the `SITE` constant in build.py). Change it there when the custom domain goes live.

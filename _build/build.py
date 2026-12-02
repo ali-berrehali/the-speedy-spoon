@@ -19,7 +19,7 @@ from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 B = os.path.join(ROOT, "_build")
-SITE = "https://malother.github.io/the-speedy-spoon/"  # canonical base (custom domain comes later)
+SITE = "https://ali-berrehali.github.io/the-speedy-spoon/"  # canonical base (custom domain comes later)
 PINTEREST = "https://www.pinterest.com/the_speedy_spoon/"
 SITE_NAME = "The Speedy Spoon"
 TAGLINE = "Quick &amp; healthy dinners for busy home cooks"
