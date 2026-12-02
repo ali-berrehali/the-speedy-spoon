@@ -404,5 +404,71 @@
    "serves": "4 servings",
    "cal": "480 kcal"
   }
+ },
+ {
+  "slug": "honey-garlic-salmon",
+  "title_tag": "15-Minute Honey Garlic Salmon | The Speedy Spoon",
+  "meta_description": "Sticky-sweet honey garlic salmon with tender asparagus \u2014 a restaurant-worthy dinner in one pan, ready in 15 minutes.",
+  "category": "Easy Dinner Recipes",
+  "h1": "15-Minute Honey Garlic Salmon",
+  "lede": "Sticky-sweet honey garlic salmon with tender asparagus \u2014 a restaurant-worthy dinner in one pan, ready in 15 minutes.",
+  "image": "assets/honey-garlic-salmon.jpg",
+  "facts": [
+   [
+    "5 mins",
+    "Prep"
+   ],
+   [
+    "10 mins",
+    "Cook"
+   ],
+   [
+    "15 mins",
+    "Total"
+   ],
+   [
+    "4 servings",
+    "Serves"
+   ],
+   [
+    "380 kcal",
+    "Calories"
+   ],
+   [
+    "34g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "4 salmon fillets (about 6 oz each)",
+   "1 tsp salt",
+   "1/2 tsp black pepper",
+   "1 tbsp olive oil",
+   "3 tbsp honey",
+   "2 tbsp soy sauce",
+   "3 cloves garlic, minced",
+   "1 tbsp butter",
+   "1 lemon, cut into wedges",
+   "1 lb asparagus, trimmed",
+   "1 tsp sesame seeds",
+   "2 tbsp chopped green onions"
+  ],
+  "steps": [
+   "Pat the salmon dry and season with salt and pepper.",
+   "Heat olive oil in a large skillet over medium-high heat. Sear the salmon 3-4 minutes per side until golden.",
+   "Whisk the honey, soy sauce and minced garlic together.",
+   "Pour the sauce over the salmon, add the butter, and simmer 2-3 minutes, spooning the glaze over the fillets until sticky.",
+   "Add the asparagus to the pan and cook 3 minutes until bright green and just tender.",
+   "Serve straight from the pan with lemon wedges, sesame seeds and green onions scattered over the top."
+  ],
+  "tip_html": "<strong>Tip:</strong> Don't overcook the salmon \u2014 pull it when the center is still slightly translucent; it finishes cooking on the plate.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"15-Minute Honey Garlic Salmon\", \"description\": \"Sticky-sweet honey garlic salmon with tender asparagus \\u2014 a restaurant-worthy dinner in one pan, ready in 15 minutes.\", \"image\": \"https://malother.github.io/the-speedy-spoon/assets/honey-garlic-salmon.jpg\", \"recipeCategory\": \"Easy Dinner Recipes\", \"prepTime\": \"PT5M\", \"cookTime\": \"PT10M\", \"totalTime\": \"PT15M\", \"recipeYield\": \"4 servings\", \"recipeIngredient\": [\"4 salmon fillets (about 6 oz each)\", \"1 tsp salt\", \"1/2 tsp black pepper\", \"1 tbsp olive oil\", \"3 tbsp honey\", \"2 tbsp soy sauce\", \"3 cloves garlic, minced\", \"1 tbsp butter\", \"1 lemon, cut into wedges\", \"1 lb asparagus, trimmed\", \"1 tsp sesame seeds\", \"2 tbsp chopped green onions\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Pat the salmon dry and season with salt and pepper.\"}, {\"@type\": \"HowToStep\", \"text\": \"Heat olive oil in a large skillet over medium-high heat. Sear the salmon 3-4 minutes per side until golden.\"}, {\"@type\": \"HowToStep\", \"text\": \"Whisk the honey, soy sauce and minced garlic together.\"}, {\"@type\": \"HowToStep\", \"text\": \"Pour the sauce over the salmon, add the butter, and simmer 2-3 minutes, spooning the glaze over the fillets until sticky.\"}, {\"@type\": \"HowToStep\", \"text\": \"Add the asparagus to the pan and cook 3 minutes until bright green and just tender.\"}, {\"@type\": \"HowToStep\", \"text\": \"Serve straight from the pan with lemon wedges, sesame seeds and green onions scattered over the top.\"}]}",
+  "card": {
+   "title": "15-Minute Honey Garlic Salmon",
+   "desc": "Sticky-sweet honey garlic salmon with tender asparagus \u2014 a restaurant-worthy dinner in one pan, ready in 15 minutes.",
+   "total": "15 mins",
+   "serves": "4 servings",
+   "cal": "380 kcal"
+  }
  }
 ]
