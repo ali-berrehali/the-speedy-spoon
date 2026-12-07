@@ -1,5 +1,76 @@
 [
  {
+  "slug": "one-pot-lasagna-soup",
+  "title_tag": "One-Pot Lasagna Soup | The Speedy Spoon",
+  "meta_description": "All the cozy flavors of lasagna in one pot — broken noodles, sausage, a creamy tomato broth and a melty ricotta topping. Ready in 35 minutes.",
+  "category": "Soup Recipes",
+  "h1": "One-Pot Lasagna Soup",
+  "lede": "All the cozy flavors of lasagna in one pot — broken noodles, sausage, a creamy tomato broth and a melty ricotta topping. Ready in 35 minutes.",
+  "image": "assets/one-pot-lasagna-soup.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "25 mins",
+    "Cook"
+   ],
+   [
+    "35 mins",
+    "Total"
+   ],
+   [
+    "6 servings",
+    "Serves"
+   ],
+   [
+    "480 kcal",
+    "Calories"
+   ],
+   [
+    "32g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "1 tbsp olive oil",
+   "1 yellow onion, diced",
+   "4 cloves garlic, minced",
+   "1 lb Italian sausage (mild or hot)",
+   "1/2 lb lean ground beef",
+   "2 tbsp tomato paste",
+   "1 can (28 oz) crushed tomatoes",
+   "4 cups beef broth",
+   "8 lasagna noodles, broken into pieces",
+   "1 tsp Italian seasoning",
+   "1/2 tsp red pepper flakes",
+   "1/2 cup heavy cream",
+   "1 cup ricotta cheese",
+   "1 cup shredded mozzarella",
+   "1/2 cup grated parmesan",
+   "Handful of fresh basil, torn",
+   "Salt and black pepper, to taste"
+  ],
+  "steps": [
+   "Heat the olive oil in a large pot over medium heat. Cook the onion 4-5 minutes until soft, then add the garlic for 30 seconds.",
+   "Add the sausage and ground beef, breaking into pieces with a wooden spoon, and cook until no longer pink. Season with salt, pepper, Italian seasoning and red pepper flakes.",
+   "Stir in the tomato paste and cook 2 minutes, then pour in the crushed tomatoes and beef broth. Bring to a gentle boil.",
+   "Add the broken lasagna noodles, reduce the heat, and simmer 10-12 minutes until al dente, stirring now and then so they don't stick.",
+   "Stir in the heavy cream and torn basil. In a small bowl, mix the ricotta, mozzarella and parmesan with a pinch of salt and pepper.",
+   "Ladle into bowls and top each with a dollop of the cheese mixture and extra basil. Serve hot."
+  ],
+  "tip_html": "<strong>Tip:</strong> The noodles keep soaking up broth as the soup sits — add a splash of broth when reheating, or cook the noodles separately if you want leftovers.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"One-Pot Lasagna Soup\", \"description\": \"All the cozy flavors of lasagna in one pot — broken noodles, sausage, a creamy tomato broth and a melty ricotta topping. Ready in 35 minutes.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/one-pot-lasagna-soup.jpg\", \"recipeCategory\": \"Soup Recipes\", \"prepTime\": \"PT10M\", \"cookTime\": \"PT25M\", \"totalTime\": \"PT35M\", \"recipeYield\": \"6 servings\", \"recipeIngredient\": [\"1 tbsp olive oil\", \"1 yellow onion, diced\", \"4 cloves garlic, minced\", \"1 lb Italian sausage (mild or hot)\", \"1/2 lb lean ground beef\", \"2 tbsp tomato paste\", \"1 can (28 oz) crushed tomatoes\", \"4 cups beef broth\", \"8 lasagna noodles, broken into pieces\", \"1 tsp Italian seasoning\", \"1/2 tsp red pepper flakes\", \"1/2 cup heavy cream\", \"1 cup ricotta cheese\", \"1 cup shredded mozzarella\", \"1/2 cup grated parmesan\", \"Handful of fresh basil, torn\", \"Salt and black pepper, to taste\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Heat the olive oil in a large pot over medium heat. Cook the onion 4-5 minutes until soft, then add the garlic for 30 seconds.\"}, {\"@type\": \"HowToStep\", \"text\": \"Add the sausage and ground beef, breaking into pieces with a wooden spoon, and cook until no longer pink. Season with salt, pepper, Italian seasoning and red pepper flakes.\"}, {\"@type\": \"HowToStep\", \"text\": \"Stir in the tomato paste and cook 2 minutes, then pour in the crushed tomatoes and beef broth. Bring to a gentle boil.\"}, {\"@type\": \"HowToStep\", \"text\": \"Add the broken lasagna noodles, reduce the heat, and simmer 10-12 minutes until al dente, stirring now and then so they don't stick.\"}, {\"@type\": \"HowToStep\", \"text\": \"Stir in the heavy cream and torn basil. In a small bowl, mix the ricotta, mozzarella and parmesan with a pinch of salt and pepper.\"}, {\"@type\": \"HowToStep\", \"text\": \"Ladle into bowls and top each with a dollop of the cheese mixture and extra basil. Serve hot.\"}]}",
+  "card": {
+   "title": "One-Pot Lasagna Soup",
+   "desc": "All the cozy flavors of lasagna in one pot — broken noodles, sausage, a creamy tomato broth and a melty ricotta topping. Ready in 35 minutes.",
+   "total": "35 mins",
+   "serves": "6 servings",
+   "cal": "480 kcal"
+  }
+ },
+ {
   "slug": "street-corn-sweet-potato-bowl",
   "title_tag": "Street Corn Sweet Potato Bowl | The Speedy Spoon",
   "meta_description": "Smoky roasted sweet potatoes, charred corn, black beans and a creamy lime sauce — a street-corn-inspired bowl on the table in 35 minutes.",
@@ -65,7 +136,7 @@
    "cal": "460 kcal"
   }
  },
-{
+ {
   "slug": "slow-cooker-pot-roast",
   "title_tag": "Slow Cooker Pot Roast with Mashed Potatoes | The Speedy Spoon",
   "meta_description": "Tender beef, rich gravy, and the easiest cozy Sunday dinner — the slow cooker does all the work.",
@@ -474,10 +545,10 @@
  {
   "slug": "honey-garlic-salmon",
   "title_tag": "15-Minute Honey Garlic Salmon | The Speedy Spoon",
-  "meta_description": "Sticky-sweet honey garlic salmon with tender asparagus \u2014 a restaurant-worthy dinner in one pan, ready in 15 minutes.",
+  "meta_description": "Sticky-sweet honey garlic salmon with tender asparagus — a restaurant-worthy dinner in one pan, ready in 15 minutes.",
   "category": "Easy Dinner Recipes",
   "h1": "15-Minute Honey Garlic Salmon",
-  "lede": "Sticky-sweet honey garlic salmon with tender asparagus \u2014 a restaurant-worthy dinner in one pan, ready in 15 minutes.",
+  "lede": "Sticky-sweet honey garlic salmon with tender asparagus — a restaurant-worthy dinner in one pan, ready in 15 minutes.",
   "image": "assets/honey-garlic-salmon.jpg",
   "facts": [
    [
@@ -527,11 +598,11 @@
    "Add the asparagus to the pan and cook 3 minutes until bright green and just tender.",
    "Serve straight from the pan with lemon wedges, sesame seeds and green onions scattered over the top."
   ],
-  "tip_html": "<strong>Tip:</strong> Don't overcook the salmon \u2014 pull it when the center is still slightly translucent; it finishes cooking on the plate.",
+  "tip_html": "<strong>Tip:</strong> Don't overcook the salmon — pull it when the center is still slightly translucent; it finishes cooking on the plate.",
   "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"15-Minute Honey Garlic Salmon\", \"description\": \"Sticky-sweet honey garlic salmon with tender asparagus \\u2014 a restaurant-worthy dinner in one pan, ready in 15 minutes.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/honey-garlic-salmon.jpg\", \"recipeCategory\": \"Easy Dinner Recipes\", \"prepTime\": \"PT5M\", \"cookTime\": \"PT10M\", \"totalTime\": \"PT15M\", \"recipeYield\": \"4 servings\", \"recipeIngredient\": [\"4 salmon fillets (about 6 oz each)\", \"1 tsp salt\", \"1/2 tsp black pepper\", \"1 tbsp olive oil\", \"3 tbsp honey\", \"2 tbsp soy sauce\", \"3 cloves garlic, minced\", \"1 tbsp butter\", \"1 lemon, cut into wedges\", \"1 lb asparagus, trimmed\", \"1 tsp sesame seeds\", \"2 tbsp chopped green onions\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Pat the salmon dry and season with salt and pepper.\"}, {\"@type\": \"HowToStep\", \"text\": \"Heat olive oil in a large skillet over medium-high heat. Sear the salmon 3-4 minutes per side until golden.\"}, {\"@type\": \"HowToStep\", \"text\": \"Whisk the honey, soy sauce and minced garlic together.\"}, {\"@type\": \"HowToStep\", \"text\": \"Pour the sauce over the salmon, add the butter, and simmer 2-3 minutes, spooning the glaze over the fillets until sticky.\"}, {\"@type\": \"HowToStep\", \"text\": \"Add the asparagus to the pan and cook 3 minutes until bright green and just tender.\"}, {\"@type\": \"HowToStep\", \"text\": \"Serve straight from the pan with lemon wedges, sesame seeds and green onions scattered over the top.\"}]}",
   "card": {
    "title": "15-Minute Honey Garlic Salmon",
-   "desc": "Sticky-sweet honey garlic salmon with tender asparagus \u2014 a restaurant-worthy dinner in one pan, ready in 15 minutes.",
+   "desc": "Sticky-sweet honey garlic salmon with tender asparagus — a restaurant-worthy dinner in one pan, ready in 15 minutes.",
    "total": "15 mins",
    "serves": "4 servings",
    "cal": "380 kcal"
