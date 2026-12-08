@@ -1,5 +1,71 @@
 [
  {
+  "slug": "sheet-pan-chicken-fajitas",
+  "title_tag": "Sheet Pan Chicken Fajitas | The Speedy Spoon",
+  "meta_description": "Juicy chicken, charred peppers and onions, all roasted on one pan — weeknight fajitas with almost no cleanup. Ready in 35 minutes.",
+  "category": "Easy Dinner Recipes",
+  "h1": "Sheet Pan Chicken Fajitas",
+  "lede": "Juicy chicken, charred peppers and onions, all roasted on one pan — weeknight fajitas with almost no cleanup. Ready in 35 minutes.",
+  "image": "assets/sheet-pan-chicken-fajitas.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "25 mins",
+    "Cook"
+   ],
+   [
+    "35 mins",
+    "Total"
+   ],
+   [
+    "4 servings",
+    "Serves"
+   ],
+   [
+    "480 kcal",
+    "Calories"
+   ],
+   [
+    "38g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "1 1/2 lb chicken breast, sliced into thin strips",
+   "3 bell peppers (red, yellow and green), sliced",
+   "1 large red onion, sliced",
+   "2 tbsp olive oil",
+   "1 tbsp chili powder",
+   "1 tsp ground cumin",
+   "1 tsp smoked paprika",
+   "1/2 tsp garlic powder",
+   "1/2 tsp onion powder",
+   "1 lime, juiced",
+   "8 small flour tortillas, warmed",
+   "Sour cream, salsa, shredded cheese and cilantro, to serve"
+  ],
+  "steps": [
+   "Heat the oven to 425°F (220°C). Line a large sheet pan with parchment paper.",
+   "Toss the chicken strips, peppers and onion with the olive oil, chili powder, cumin, smoked paprika, garlic powder, onion powder and a good pinch of salt.",
+   "Spread everything in a single layer on the sheet pan — don't crowd the pan, or it steams instead of roasting.",
+   "Roast 20-25 minutes, tossing once halfway through, until the chicken is cooked through and the peppers are charred at the edges.",
+   "Squeeze the lime juice over the hot pan and toss everything once more.",
+   "Pile into warm tortillas with sour cream, salsa, cheese and cilantro. Serve straight from the pan."
+  ],
+  "tip_html": "<strong>Tip:</strong> Cut the chicken and peppers the same thickness so everything cooks at the same speed — strips about as wide as your finger.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Sheet Pan Chicken Fajitas\", \"description\": \"Juicy chicken, charred peppers and onions, all roasted on one pan \\u2014 weeknight fajitas with almost no cleanup. Ready in 35 minutes.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/sheet-pan-chicken-fajitas.jpg\", \"recipeCategory\": \"Easy Dinner Recipes\", \"prepTime\": \"PT10M\", \"cookTime\": \"PT25M\", \"totalTime\": \"PT35M\", \"recipeYield\": \"4 servings\", \"recipeIngredient\": [\"1 1/2 lb chicken breast, sliced into thin strips\", \"3 bell peppers (red, yellow and green), sliced\", \"1 large red onion, sliced\", \"2 tbsp olive oil\", \"1 tbsp chili powder\", \"1 tsp ground cumin\", \"1 tsp smoked paprika\", \"1/2 tsp garlic powder\", \"1/2 tsp onion powder\", \"1 lime, juiced\", \"8 small flour tortillas, warmed\", \"Sour cream, salsa, shredded cheese and cilantro, to serve\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Heat the oven to 425\\u00b0F (220\\u00b0C). Line a large sheet pan with parchment paper.\"}, {\"@type\": \"HowToStep\", \"text\": \"Toss the chicken strips, peppers and onion with the olive oil, chili powder, cumin, smoked paprika, garlic powder, onion powder and a good pinch of salt.\"}, {\"@type\": \"HowToStep\", \"text\": \"Spread everything in a single layer on the sheet pan \\u2014 don't crowd the pan, or it steams instead of roasting.\"}, {\"@type\": \"HowToStep\", \"text\": \"Roast 20-25 minutes, tossing once halfway through, until the chicken is cooked through and the peppers are charred at the edges.\"}, {\"@type\": \"HowToStep\", \"text\": \"Squeeze the lime juice over the hot pan and toss everything once more.\"}, {\"@type\": \"HowToStep\", \"text\": \"Pile into warm tortillas with sour cream, salsa, cheese and cilantro. Serve straight from the pan.\"}]}",
+  "card": {
+   "title": "Sheet Pan Chicken Fajitas",
+   "desc": "Juicy chicken, charred peppers and onions, all roasted on one pan — weeknight fajitas with almost no cleanup. Ready in 35 minutes.",
+   "total": "35 mins",
+   "serves": "4 servings",
+   "cal": "480 kcal"
+  }
+ },
+ {
   "slug": "one-pot-lasagna-soup",
   "title_tag": "One-Pot Lasagna Soup | The Speedy Spoon",
   "meta_description": "All the cozy flavors of lasagna in one pot — broken noodles, sausage, a creamy tomato broth and a melty ricotta topping. Ready in 35 minutes.",
