@@ -1,5 +1,71 @@
 [
  {
+  "slug": "cheeseburger-smash-tacos",
+  "title_tag": "Cheeseburger Smash Tacos | The Speedy Spoon",
+  "meta_description": "Crispy-edged smash burger tacos with melted cheddar, fresh toppings and burger sauce — all the flavor of a cheeseburger in a golden tortilla. Ready in 35 minutes.",
+  "category": "Easy Dinner Recipes",
+  "h1": "Cheeseburger Smash Tacos",
+  "lede": "Crispy-edged smash burger tacos with melted cheddar, fresh toppings and burger sauce — all the flavor of a cheeseburger in a golden tortilla. Ready in 35 minutes.",
+  "image": "assets/cheeseburger-smash-tacos.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "25 mins",
+    "Cook"
+   ],
+   [
+    "35 mins",
+    "Total"
+   ],
+   [
+    "4 servings",
+    "Serves"
+   ],
+   [
+    "520 kcal",
+    "Calories"
+   ],
+   [
+    "32g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "1 lb ground beef (80/20)",
+   "8 small flour tortillas",
+   "8 slices cheddar cheese",
+   "1 tsp garlic powder",
+   "1 tsp onion powder",
+   "1/2 tsp smoked paprika",
+   "1 cup shredded iceberg lettuce",
+   "1 large tomato, diced",
+   "1/2 red onion, finely diced",
+   "1/2 cup dill pickle slices",
+   "1/4 cup mayonnaise",
+   "2 tbsp ketchup, 1 tbsp yellow mustard and 1 tsp pickle juice, mixed (burger sauce)"
+  ],
+  "steps": [
+   "Stir the mayonnaise, ketchup, mustard and pickle juice together for the burger sauce. Set aside.",
+   "Season the ground beef with the garlic powder, onion powder, smoked paprika and a good pinch of salt and pepper. Divide into 8 equal balls.",
+   "Press each ball of beef flat onto a tortilla, spreading it thin right to the edges.",
+   "Heat a large dry skillet over medium-high heat. Place the tacos beef-side down and cook 2-3 minutes, pressing gently, until the beef is browned and crispy at the edges.",
+   "Flip, top each taco with a slice of cheddar, cover and cook 1 minute more until the cheese melts and the tortilla is golden.",
+   "Top with lettuce, tomato, red onion and pickles, drizzle with burger sauce, fold and serve straight away."
+  ],
+  "tip_html": "<strong>Tip:</strong> Press the beef as thin as you can — a smash burger cooks in minutes and the thin edges go deliciously crispy.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Cheeseburger Smash Tacos\", \"description\": \"Crispy-edged smash burger tacos with melted cheddar, fresh toppings and burger sauce — all the flavor of a cheeseburger in a golden tortilla. Ready in 35 minutes.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/cheeseburger-smash-tacos.jpg\", \"recipeCategory\": \"Easy Dinner Recipes\", \"prepTime\": \"PT10M\", \"cookTime\": \"PT25M\", \"totalTime\": \"PT35M\", \"recipeYield\": \"4 servings\", \"recipeIngredient\": [\"1 lb ground beef (80/20)\", \"8 small flour tortillas\", \"8 slices cheddar cheese\", \"1 tsp garlic powder\", \"1 tsp onion powder\", \"1/2 tsp smoked paprika\", \"1 cup shredded iceberg lettuce\", \"1 large tomato, diced\", \"1/2 red onion, finely diced\", \"1/2 cup dill pickle slices\", \"1/4 cup mayonnaise\", \"2 tbsp ketchup, 1 tbsp yellow mustard and 1 tsp pickle juice, mixed (burger sauce)\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Stir the mayonnaise, ketchup, mustard and pickle juice together for the burger sauce. Set aside.\"}, {\"@type\": \"HowToStep\", \"text\": \"Season the ground beef with the garlic powder, onion powder, smoked paprika and a good pinch of salt and pepper. Divide into 8 equal balls.\"}, {\"@type\": \"HowToStep\", \"text\": \"Press each ball of beef flat onto a tortilla, spreading it thin right to the edges.\"}, {\"@type\": \"HowToStep\", \"text\": \"Heat a large dry skillet over medium-high heat. Place the tacos beef-side down and cook 2-3 minutes, pressing gently, until the beef is browned and crispy at the edges.\"}, {\"@type\": \"HowToStep\", \"text\": \"Flip, top each taco with a slice of cheddar, cover and cook 1 minute more until the cheese melts and the tortilla is golden.\"}, {\"@type\": \"HowToStep\", \"text\": \"Top with lettuce, tomato, red onion and pickles, drizzle with burger sauce, fold and serve straight away.\"}]}",
+  "card": {
+   "title": "Cheeseburger Smash Tacos",
+   "desc": "Crispy-edged smash burger tacos with melted cheddar, fresh toppings and burger sauce — all the flavor of a cheeseburger in a golden tortilla. Ready in 35 minutes.",
+   "total": "35 mins",
+   "serves": "4 servings",
+   "cal": "520 kcal"
+  }
+ },
+ {
   "slug": "sheet-pan-chicken-fajitas",
   "title_tag": "Sheet Pan Chicken Fajitas | The Speedy Spoon",
   "meta_description": "Juicy chicken, charred peppers and onions, all roasted on one pan — weeknight fajitas with almost no cleanup. Ready in 35 minutes.",
