@@ -1,5 +1,71 @@
 [
  {
+  "slug": "crockpot-chicken-alfredo-lasagna-soup",
+  "title_tag": "Crockpot Chicken Alfredo Lasagna Soup | The Speedy Spoon",
+  "meta_description": "Creamy Alfredo broth, tender shredded chicken and broken lasagna noodles — all the cozy comfort of lasagna in a spoonable soup. Ready in 35 minutes.",
+  "category": "Soup Recipes",
+  "h1": "Crockpot Chicken Alfredo Lasagna Soup",
+  "lede": "Creamy Alfredo broth, tender shredded chicken and broken lasagna noodles — all the cozy comfort of lasagna in a spoonable soup. Ready in 35 minutes.",
+  "image": "assets/crockpot-chicken-alfredo-lasagna-soup.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "25 mins",
+    "Cook"
+   ],
+   [
+    "35 mins",
+    "Total"
+   ],
+   [
+    "4 servings",
+    "Serves"
+   ],
+   [
+    "540 kcal",
+    "Calories"
+   ],
+   [
+    "38g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "1 lb boneless, skinless chicken breast",
+   "1 tbsp olive oil",
+   "1 small onion, diced",
+   "4 cloves garlic, minced",
+   "4 cups chicken broth",
+   "1 jar (15 oz) Alfredo sauce",
+   "8 lasagna noodles, broken into pieces",
+   "1 tsp Italian seasoning",
+   "1/2 tsp red pepper flakes",
+   "4 oz cream cheese, cubed",
+   "1 cup shredded mozzarella and 1/2 cup grated parmesan",
+   "2 cups baby spinach and fresh basil, to serve"
+  ],
+  "steps": [
+   "Heat the olive oil in a large pot over medium heat. Cook the onion 4-5 minutes until soft, then add the garlic for 30 seconds.",
+   "Pour in the chicken broth and Alfredo sauce, stir in the Italian seasoning and red pepper flakes, and bring to a gentle simmer.",
+   "Add the chicken breasts, cover and simmer 15-18 minutes until cooked through. Remove, shred with two forks and return to the pot.",
+   "Stir in the broken lasagna noodles and cook 10-12 minutes until tender, stirring now and then so they don't stick.",
+   "Turn the heat to low, stir in the cream cheese until melted, then add the mozzarella, parmesan and spinach. Cook 2 minutes until the spinach wilts and the soup is creamy.",
+   "Ladle into bowls, top with extra parmesan and fresh basil, and serve hot."
+  ],
+  "tip_html": "<strong>Tip:</strong> Shred the chicken while it is still warm — it pulls apart in seconds with two forks.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Crockpot Chicken Alfredo Lasagna Soup\", \"description\": \"Creamy Alfredo broth, tender shredded chicken and broken lasagna noodles — all the cozy comfort of lasagna in a spoonable soup. Ready in 35 minutes.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/crockpot-chicken-alfredo-lasagna-soup.jpg\", \"recipeCategory\": \"Soup Recipes\", \"prepTime\": \"PT10M\", \"cookTime\": \"PT25M\", \"totalTime\": \"PT35M\", \"recipeYield\": \"4 servings\", \"recipeIngredient\": [\"1 lb boneless, skinless chicken breast\", \"1 tbsp olive oil\", \"1 small onion, diced\", \"4 cloves garlic, minced\", \"4 cups chicken broth\", \"1 jar (15 oz) Alfredo sauce\", \"8 lasagna noodles, broken into pieces\", \"1 tsp Italian seasoning\", \"1/2 tsp red pepper flakes\", \"4 oz cream cheese, cubed\", \"1 cup shredded mozzarella and 1/2 cup grated parmesan\", \"2 cups baby spinach and fresh basil, to serve\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Heat the olive oil in a large pot over medium heat. Cook the onion 4-5 minutes until soft, then add the garlic for 30 seconds.\"}, {\"@type\": \"HowToStep\", \"text\": \"Pour in the chicken broth and Alfredo sauce, stir in the Italian seasoning and red pepper flakes, and bring to a gentle simmer.\"}, {\"@type\": \"HowToStep\", \"text\": \"Add the chicken breasts, cover and simmer 15-18 minutes until cooked through. Remove, shred with two forks and return to the pot.\"}, {\"@type\": \"HowToStep\", \"text\": \"Stir in the broken lasagna noodles and cook 10-12 minutes until tender, stirring now and then so they don't stick.\"}, {\"@type\": \"HowToStep\", \"text\": \"Turn the heat to low, stir in the cream cheese until melted, then add the mozzarella, parmesan and spinach. Cook 2 minutes until the spinach wilts and the soup is creamy.\"}, {\"@type\": \"HowToStep\", \"text\": \"Ladle into bowls, top with extra parmesan and fresh basil, and serve hot.\"}]}",
+  "card": {
+   "title": "Crockpot Chicken Alfredo Lasagna Soup",
+   "desc": "Creamy Alfredo broth, tender shredded chicken and broken lasagna noodles — all the cozy comfort of lasagna in a spoonable soup. Ready in 35 minutes.",
+   "total": "35 mins",
+   "serves": "4 servings",
+   "cal": "540 kcal"
+  }
+ },
+ {
   "slug": "cheeseburger-smash-tacos",
   "title_tag": "Cheeseburger Smash Tacos | The Speedy Spoon",
   "meta_description": "Crispy-edged smash burger tacos with melted cheddar, fresh toppings and burger sauce — all the flavor of a cheeseburger in a golden tortilla. Ready in 35 minutes.",
