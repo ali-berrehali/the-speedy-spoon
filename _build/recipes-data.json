@@ -1,5 +1,73 @@
 [
  {
+  "slug": "creamy-tuscan-chicken",
+  "title_tag": "Creamy Tuscan Chicken | The Speedy Spoon",
+  "meta_description": "Golden chicken thighs simmered in a creamy garlic parmesan sauce with sun-dried tomatoes and spinach — a one-pan dinner that tastes like a restaurant. Ready in 35 minutes.",
+  "category": "Easy Dinner Recipes",
+  "h1": "Creamy Tuscan Chicken",
+  "lede": "Golden chicken thighs simmered in a creamy garlic parmesan sauce with sun-dried tomatoes and spinach — a one-pan dinner that tastes like a restaurant. Ready in 35 minutes.",
+  "image": "assets/creamy-tuscan-chicken.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "25 mins",
+    "Cook"
+   ],
+   [
+    "35 mins",
+    "Total"
+   ],
+   [
+    "4 servings",
+    "Serves"
+   ],
+   [
+    "560 kcal",
+    "Calories"
+   ],
+   [
+    "38g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "4 boneless, skinless chicken thighs",
+   "1 tbsp cornstarch, plus salt and pepper",
+   "1 tbsp sun-dried tomato oil or olive oil",
+   "1 tbsp butter",
+   "1 shallot, finely chopped",
+   "3 cloves garlic, crushed",
+   "1/2 cup sun-dried tomatoes, chopped",
+   "1 tsp smoked paprika and 1/2 tbsp Italian herbs",
+   "Pinch of chili flakes and 1 tbsp tomato paste",
+   "1 cup heavy cream",
+   "3/4 cup chicken stock",
+   "1/2 cup grated parmesan, plus more to serve",
+   "2 cups baby spinach",
+   "Fresh parsley, chopped, to serve"
+  ],
+  "steps": [
+   "Season the chicken thighs with salt, pepper and the cornstarch, coating both sides lightly.",
+   "Heat the oil in a large skillet over medium-high heat. Sear the chicken 5-6 minutes per side until golden and cooked through. Set aside.",
+   "Melt the butter in the same pan. Cook the shallot 2-3 minutes, then add the garlic, sun-dried tomatoes, paprika, Italian herbs, chili flakes and tomato paste for 1 minute.",
+   "Pour in the chicken stock and cream, scraping up the browned bits. Simmer 3-5 minutes until slightly thickened.",
+   "Stir in the parmesan until melted, then add the spinach and cook 1-2 minutes until wilted.",
+   "Return the chicken to the pan, spoon the sauce over the top and simmer 2-3 minutes. Top with parsley and extra parmesan, and serve over rice or mashed potatoes."
+  ],
+  "tip_html": "<strong>Tip:</strong> Let the chicken sear undisturbed — that deep golden crust is where all the flavor in the sauce comes from.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Creamy Tuscan Chicken\", \"description\": \"Golden chicken thighs simmered in a creamy garlic parmesan sauce with sun-dried tomatoes and spinach \\u2014 a one-pan dinner that tastes like a restaurant. Ready in 35 minutes.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/creamy-tuscan-chicken.jpg\", \"recipeCategory\": \"Easy Dinner Recipes\", \"prepTime\": \"PT10M\", \"cookTime\": \"PT25M\", \"totalTime\": \"PT35M\", \"recipeYield\": \"4 servings\", \"recipeIngredient\": [\"4 boneless, skinless chicken thighs\", \"1 tbsp cornstarch, plus salt and pepper\", \"1 tbsp sun-dried tomato oil or olive oil\", \"1 tbsp butter\", \"1 shallot, finely chopped\", \"3 cloves garlic, crushed\", \"1/2 cup sun-dried tomatoes, chopped\", \"1 tsp smoked paprika and 1/2 tbsp Italian herbs\", \"Pinch of chili flakes and 1 tbsp tomato paste\", \"1 cup heavy cream\", \"3/4 cup chicken stock\", \"1/2 cup grated parmesan, plus more to serve\", \"2 cups baby spinach\", \"Fresh parsley, chopped, to serve\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Season the chicken thighs with salt, pepper and the cornstarch, coating both sides lightly.\"}, {\"@type\": \"HowToStep\", \"text\": \"Heat the oil in a large skillet over medium-high heat. Sear the chicken 5-6 minutes per side until golden and cooked through. Set aside.\"}, {\"@type\": \"HowToStep\", \"text\": \"Melt the butter in the same pan. Cook the shallot 2-3 minutes, then add the garlic, sun-dried tomatoes, paprika, Italian herbs, chili flakes and tomato paste for 1 minute.\"}, {\"@type\": \"HowToStep\", \"text\": \"Pour in the chicken stock and cream, scraping up the browned bits. Simmer 3-5 minutes until slightly thickened.\"}, {\"@type\": \"HowToStep\", \"text\": \"Stir in the parmesan until melted, then add the spinach and cook 1-2 minutes until wilted.\"}, {\"@type\": \"HowToStep\", \"text\": \"Return the chicken to the pan, spoon the sauce over the top and simmer 2-3 minutes. Top with parsley and extra parmesan, and serve over rice or mashed potatoes.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"560 kcal\", \"proteinContent\": \"38 g\"}}",
+  "card": {
+   "title": "Creamy Tuscan Chicken",
+   "desc": "Golden chicken thighs simmered in a creamy garlic parmesan sauce with sun-dried tomatoes and spinach — a one-pan dinner that tastes like a restaurant. Ready in 35 minutes.",
+   "total": "35 mins",
+   "serves": "4 servings",
+   "cal": "560 kcal"
+  }
+ },
+ {
   "slug": "fluffy-blueberry-protein-pancakes",
   "title_tag": "Fluffy Blueberry Protein Pancakes | The Speedy Spoon",
   "meta_description": "Tall, fluffy blueberry pancakes with Greek yogurt and protein powder for a filling breakfast that still tastes like a treat. Ready in 35 minutes.",
