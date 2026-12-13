@@ -1,5 +1,76 @@
 [
  {
+  "slug": "hot-honey-chicken-pasta",
+  "title_tag": "Hot Honey Chicken Pasta | The Speedy Spoon",
+  "meta_description": "Crispy chicken tenders glazed in sticky hot honey over creamy parmesan penne — sweet, spicy and ready in 35 minutes.",
+  "category": "Easy Dinner Recipes",
+  "h1": "Hot Honey Chicken Pasta",
+  "lede": "Crispy chicken tenders glazed in sticky hot honey over creamy parmesan penne — sweet, spicy and ready in 35 minutes.",
+  "image": "assets/hot-honey-chicken-pasta.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "25 mins",
+    "Cook"
+   ],
+   [
+    "35 mins",
+    "Total"
+   ],
+   [
+    "4 servings",
+    "Serves"
+   ],
+   [
+    "720 kcal",
+    "Calories"
+   ],
+   [
+    "42g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "1 lb chicken tenderloins",
+   "1 tsp each garlic powder, onion powder and smoked paprika",
+   "1 tsp seasoned salt, plus black pepper",
+   "1 cup buttermilk",
+   "2 cups all-purpose flour",
+   "Oil, for frying",
+   "1/2 cup buffalo sauce",
+   "1/4 cup honey, plus more to drizzle",
+   "12 oz penne pasta",
+   "2 tbsp butter and 2 cloves garlic, minced",
+   "1/2 yellow onion, finely chopped",
+   "1 1/2 cups heavy cream",
+   "1/2 cup grated parmesan",
+   "1/2 cup shredded mozzarella",
+   "Chili flakes and chopped parsley, to serve"
+  ],
+  "steps": [
+   "Season the chicken with the garlic powder, onion powder, paprika, seasoned salt and pepper. Pour over the buttermilk and marinate at least 15 minutes.",
+   "Coat each tender in flour, pressing firmly, then rest on a rack for 10 minutes so the coating sticks.",
+   "Fry in hot oil at 350°F (175°C) for 5-6 minutes until deep golden and cooked through. Drain on a rack.",
+   "Simmer the buffalo sauce and honey in a small pan for 2 minutes, then toss the crispy chicken through the glaze.",
+   "Cook the penne in salted water until al dente. Save 1 cup of pasta water, then drain.",
+   "Melt the butter, soften the onion 3 minutes, add the garlic for 30 seconds, then pour in the cream and simmer 2-3 minutes.",
+   "Stir in the parmesan and mozzarella until melted and glossy, loosening with pasta water as needed. Toss with the penne.",
+   "Serve the creamy pasta topped with the hot honey chicken, extra honey, chili flakes and parsley."
+  ],
+  "tip_html": "<strong>Tip:</strong> Rest the coated chicken for 10 minutes before frying — that is what keeps the crust crispy under the hot honey glaze.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Hot Honey Chicken Pasta\", \"description\": \"Crispy chicken tenders glazed in sticky hot honey over creamy parmesan penne \\u2014 sweet, spicy and ready in 35 minutes.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/hot-honey-chicken-pasta.jpg\", \"recipeCategory\": \"Easy Dinner Recipes\", \"prepTime\": \"PT10M\", \"cookTime\": \"PT25M\", \"totalTime\": \"PT35M\", \"recipeYield\": \"4 servings\", \"recipeIngredient\": [\"1 lb chicken tenderloins\", \"1 tsp each garlic powder, onion powder and smoked paprika\", \"1 tsp seasoned salt, plus black pepper\", \"1 cup buttermilk\", \"2 cups all-purpose flour\", \"Oil, for frying\", \"1/2 cup buffalo sauce\", \"1/4 cup honey, plus more to drizzle\", \"12 oz penne pasta\", \"2 tbsp butter and 2 cloves garlic, minced\", \"1/2 yellow onion, finely chopped\", \"1 1/2 cups heavy cream\", \"1/2 cup grated parmesan\", \"1/2 cup shredded mozzarella\", \"Chili flakes and chopped parsley, to serve\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Season the chicken with the garlic powder, onion powder, paprika, seasoned salt and pepper. Pour over the buttermilk and marinate at least 15 minutes.\"}, {\"@type\": \"HowToStep\", \"text\": \"Coat each tender in flour, pressing firmly, then rest on a rack for 10 minutes so the coating sticks.\"}, {\"@type\": \"HowToStep\", \"text\": \"Fry in hot oil at 350\\u00b0F (175\\u00b0C) for 5-6 minutes until deep golden and cooked through. Drain on a rack.\"}, {\"@type\": \"HowToStep\", \"text\": \"Simmer the buffalo sauce and honey in a small pan for 2 minutes, then toss the crispy chicken through the glaze.\"}, {\"@type\": \"HowToStep\", \"text\": \"Cook the penne in salted water until al dente. Save 1 cup of pasta water, then drain.\"}, {\"@type\": \"HowToStep\", \"text\": \"Melt the butter, soften the onion 3 minutes, add the garlic for 30 seconds, then pour in the cream and simmer 2-3 minutes.\"}, {\"@type\": \"HowToStep\", \"text\": \"Stir in the parmesan and mozzarella until melted and glossy, loosening with pasta water as needed. Toss with the penne.\"}, {\"@type\": \"HowToStep\", \"text\": \"Serve the creamy pasta topped with the hot honey chicken, extra honey, chili flakes and parsley.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"720 kcal\", \"proteinContent\": \"42 g\"}}",
+  "card": {
+   "title": "Hot Honey Chicken Pasta",
+   "desc": "Crispy chicken tenders glazed in sticky hot honey over creamy parmesan penne — sweet, spicy and ready in 35 minutes.",
+   "total": "35 mins",
+   "serves": "4 servings",
+   "cal": "720 kcal"
+  }
+ },
+ {
   "slug": "creamy-tuscan-chicken",
   "title_tag": "Creamy Tuscan Chicken | The Speedy Spoon",
   "meta_description": "Golden chicken thighs simmered in a creamy garlic parmesan sauce with sun-dried tomatoes and spinach — a one-pan dinner that tastes like a restaurant. Ready in 35 minutes.",
