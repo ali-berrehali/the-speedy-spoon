@@ -1,5 +1,74 @@
 [
  {
+  "slug": "honey-garlic-chicken-pasta",
+  "title_tag": "Honey Garlic Chicken Pasta | The Speedy Spoon",
+  "meta_description": "Golden honey garlic chicken over creamy parmesan rotini with sun-dried tomatoes — sweet, savory and ready in 35 minutes.",
+  "category": "Easy Dinner Recipes",
+  "h1": "Honey Garlic Chicken Pasta",
+  "lede": "Golden honey garlic chicken over creamy parmesan rotini with sun-dried tomatoes — sweet, savory and ready in 35 minutes.",
+  "image": "assets/honey-garlic-chicken-pasta.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "25 mins",
+    "Cook"
+   ],
+   [
+    "35 mins",
+    "Total"
+   ],
+   [
+    "4 servings",
+    "Serves"
+   ],
+   [
+    "640 kcal",
+    "Calories"
+   ],
+   [
+    "42g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "3 boneless, skinless chicken breasts",
+   "1 tbsp olive oil",
+   "1 tsp garlic powder",
+   "1 tsp smoked paprika",
+   "Salt and black pepper, to taste",
+   "3 tbsp butter, divided",
+   "1 tbsp honey",
+   "1 tbsp soy sauce",
+   "12 oz rotini pasta",
+   "8 cloves garlic, minced",
+   "1 cup sun-dried tomatoes, chopped",
+   "1 1/2 cups milk",
+   "7 oz cream cheese, cubed",
+   "3/4 cup grated parmesan",
+   "Fresh parsley, chopped, to serve"
+  ],
+  "steps": [
+   "Cook the rotini in salted water until al dente. Save 1 cup of pasta water, then drain.",
+   "Season the chicken with garlic powder, smoked paprika, salt and pepper. Sear in olive oil and 1 tbsp butter for 6-7 minutes per side until golden and cooked through.",
+   "Add 2 tbsp butter, the honey and soy sauce to the pan. Baste the chicken for 1 minute until glossy, then set it aside to rest.",
+   "In the same pan, cook the garlic and sun-dried tomatoes over medium-low heat for 3-4 minutes until fragrant.",
+   "Pour in the milk, add the cream cheese and parmesan, and stir 2-3 minutes until smooth and slightly thickened.",
+   "Toss in the pasta, loosening with pasta water as needed. Slice the chicken, lay it over the pasta, shower with parsley and serve hot."
+  ],
+  "tip_html": "<strong>Tip:</strong> Let the chicken rest for 5 minutes before slicing so the honey garlic glaze stays on the meat, not on the board.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Honey Garlic Chicken Pasta\", \"description\": \"Golden honey garlic chicken over creamy parmesan rotini with sun-dried tomatoes \\u2014 sweet, savory and ready in 35 minutes.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/honey-garlic-chicken-pasta.jpg\", \"recipeCategory\": \"Easy Dinner Recipes\", \"prepTime\": \"PT10M\", \"cookTime\": \"PT25M\", \"totalTime\": \"PT35M\", \"recipeYield\": \"4 servings\", \"recipeIngredient\": [\"3 boneless, skinless chicken breasts\", \"1 tbsp olive oil\", \"1 tsp garlic powder\", \"1 tsp smoked paprika\", \"Salt and black pepper, to taste\", \"3 tbsp butter, divided\", \"1 tbsp honey\", \"1 tbsp soy sauce\", \"12 oz rotini pasta\", \"8 cloves garlic, minced\", \"1 cup sun-dried tomatoes, chopped\", \"1 1/2 cups milk\", \"7 oz cream cheese, cubed\", \"3/4 cup grated parmesan\", \"Fresh parsley, chopped, to serve\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Cook the rotini in salted water until al dente. Save 1 cup of pasta water, then drain.\"}, {\"@type\": \"HowToStep\", \"text\": \"Season the chicken with garlic powder, smoked paprika, salt and pepper. Sear in olive oil and 1 tbsp butter for 6-7 minutes per side until golden and cooked through.\"}, {\"@type\": \"HowToStep\", \"text\": \"Add 2 tbsp butter, the honey and soy sauce to the pan. Baste the chicken for 1 minute until glossy, then set it aside to rest.\"}, {\"@type\": \"HowToStep\", \"text\": \"In the same pan, cook the garlic and sun-dried tomatoes over medium-low heat for 3-4 minutes until fragrant.\"}, {\"@type\": \"HowToStep\", \"text\": \"Pour in the milk, add the cream cheese and parmesan, and stir 2-3 minutes until smooth and slightly thickened.\"}, {\"@type\": \"HowToStep\", \"text\": \"Toss in the pasta, loosening with pasta water as needed. Slice the chicken, lay it over the pasta, shower with parsley and serve hot.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"640 kcal\", \"proteinContent\": \"42 g\"}}",
+  "card": {
+   "title": "Honey Garlic Chicken Pasta",
+   "desc": "Golden honey garlic chicken over creamy parmesan rotini with sun-dried tomatoes — sweet, savory and ready in 35 minutes.",
+   "total": "35 mins",
+   "serves": "4 servings",
+   "cal": "640 kcal"
+  }
+ },
+ {
   "slug": "hot-honey-chicken-pasta",
   "title_tag": "Hot Honey Chicken Pasta | The Speedy Spoon",
   "meta_description": "Crispy chicken tenders glazed in sticky hot honey over creamy parmesan penne — sweet, spicy and ready in 35 minutes.",
