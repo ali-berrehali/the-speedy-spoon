@@ -1,5 +1,77 @@
 [
  {
+  "slug": "garlic-butter-steak-bites",
+  "title_tag": "Garlic Butter Steak Bites | The Speedy Spoon",
+  "meta_description": "Juicy steak bites tossed in garlic herb butter over creamy mashed potatoes, with asparagus and garlic bread — ready in 35 minutes.",
+  "category": "High-Protein Dinners",
+  "h1": "Garlic Butter Steak Bites",
+  "lede": "Juicy steak bites tossed in garlic herb butter over creamy mashed potatoes, with asparagus and garlic bread — ready in 35 minutes.",
+  "image": "assets/garlic-butter-steak-bites.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "25 mins",
+    "Cook"
+   ],
+   [
+    "35 mins",
+    "Total"
+   ],
+   [
+    "4 servings",
+    "Serves"
+   ],
+   [
+    "680 kcal",
+    "Calories"
+   ],
+   [
+    "45g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "1 1/2 lb sirloin steak, cut into 1-inch bites",
+   "1 tbsp olive oil",
+   "1 tsp steak seasoning",
+   "Salt and black pepper, to taste",
+   "4 tbsp butter, softened",
+   "2 tsp garlic, minced",
+   "1/2 tbsp Dijon mustard",
+   "1 tbsp chopped parsley",
+   "1 tbsp chopped chives",
+   "1 tsp lemon juice",
+   "1/4 tsp paprika",
+   "1/4 tsp cayenne pepper",
+   "2 lb russet potatoes, peeled and diced",
+   "1/3 cup warm heavy cream",
+   "1 lb asparagus, trimmed",
+   "4 slices baguette, for garlic bread"
+  ],
+  "steps": [
+   "Boil the potatoes in salted water until fork-tender, 15-18 minutes. Drain and mash with the warm cream, salt and pepper.",
+   "Mash the butter with the garlic, Dijon, parsley, chives, lemon juice, paprika, cayenne, salt and pepper.",
+   "Pat the steak bites very dry and season with steak seasoning, salt and pepper.",
+   "Sear in hot olive oil in a cast-iron skillet, about 2 minutes per side, until deeply browned. Do not crowd the pan.",
+   "Lower the heat, add 2 tbsp of the garlic herb butter and toss until the steak is glossy and coated.",
+   "Saute the asparagus in the same pan until just tender, about 6-8 minutes.",
+   "Spread the remaining garlic butter on the baguette and bake at 400F for 8-10 minutes until golden.",
+   "Serve the steak bites over the mashed potatoes with asparagus and garlic bread. Spoon extra butter over the top."
+  ],
+  "tip_html": "<strong>Tip:</strong> Pat the steak bites completely dry and sear in a single layer — crowding the pan steams the meat instead of browning it.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Garlic Butter Steak Bites\", \"description\": \"Juicy steak bites tossed in garlic herb butter over creamy mashed potatoes, with asparagus and garlic bread \\u2014 ready in 35 minutes.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/garlic-butter-steak-bites.jpg\", \"recipeCategory\": \"High-Protein Dinners\", \"prepTime\": \"PT10M\", \"cookTime\": \"PT25M\", \"totalTime\": \"PT35M\", \"recipeYield\": \"4 servings\", \"recipeIngredient\": [\"1 1/2 lb sirloin steak, cut into 1-inch bites\", \"1 tbsp olive oil\", \"1 tsp steak seasoning\", \"Salt and black pepper, to taste\", \"4 tbsp butter, softened\", \"2 tsp garlic, minced\", \"1/2 tbsp Dijon mustard\", \"1 tbsp chopped parsley\", \"1 tbsp chopped chives\", \"1 tsp lemon juice\", \"1/4 tsp paprika\", \"1/4 tsp cayenne pepper\", \"2 lb russet potatoes, peeled and diced\", \"1/3 cup warm heavy cream\", \"1 lb asparagus, trimmed\", \"4 slices baguette, for garlic bread\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Boil the potatoes in salted water until fork-tender, 15-18 minutes. Drain and mash with the warm cream, salt and pepper.\"}, {\"@type\": \"HowToStep\", \"text\": \"Mash the butter with the garlic, Dijon, parsley, chives, lemon juice, paprika, cayenne, salt and pepper.\"}, {\"@type\": \"HowToStep\", \"text\": \"Pat the steak bites very dry and season with steak seasoning, salt and pepper.\"}, {\"@type\": \"HowToStep\", \"text\": \"Sear in hot olive oil in a cast-iron skillet, about 2 minutes per side, until deeply browned. Do not crowd the pan.\"}, {\"@type\": \"HowToStep\", \"text\": \"Lower the heat, add 2 tbsp of the garlic herb butter and toss until the steak is glossy and coated.\"}, {\"@type\": \"HowToStep\", \"text\": \"Saute the asparagus in the same pan until just tender, about 6-8 minutes.\"}, {\"@type\": \"HowToStep\", \"text\": \"Spread the remaining garlic butter on the baguette and bake at 400F for 8-10 minutes until golden.\"}, {\"@type\": \"HowToStep\", \"text\": \"Serve the steak bites over the mashed potatoes with asparagus and garlic bread. Spoon extra butter over the top.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"680 kcal\", \"proteinContent\": \"45 g\"}}",
+  "card": {
+   "title": "Garlic Butter Steak Bites",
+   "desc": "Juicy steak bites tossed in garlic herb butter over creamy mashed potatoes, with asparagus and garlic bread — ready in 35 minutes.",
+   "total": "35 mins",
+   "serves": "4 servings",
+   "cal": "680 kcal"
+  }
+ },
+ {
   "slug": "honey-garlic-chicken-pasta",
   "title_tag": "Honey Garlic Chicken Pasta | The Speedy Spoon",
   "meta_description": "Golden honey garlic chicken over creamy parmesan rotini with sun-dried tomatoes — sweet, savory and ready in 35 minutes.",
