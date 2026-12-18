@@ -1,5 +1,81 @@
 [
  {
+  "slug": "creamy-chicken-noodle-soup",
+  "title_tag": "Creamy Chicken Noodle Soup | The Speedy Spoon",
+  "meta_description": "Cozy creamy chicken noodle soup with shredded chicken, tender potatoes, carrots, fresh herbs and a squeeze of lemon - ready in 35 minutes.",
+  "category": "Soup Recipes",
+  "h1": "Creamy Chicken Noodle Soup",
+  "lede": "Cozy creamy chicken noodle soup with shredded chicken, tender potatoes, carrots, fresh herbs and a squeeze of lemon - ready in 35 minutes.",
+  "image": "assets/creamy-chicken-noodle-soup.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "25 mins",
+    "Cook"
+   ],
+   [
+    "35 mins",
+    "Total"
+   ],
+   [
+    "4 servings",
+    "Serves"
+   ],
+   [
+    "540 kcal",
+    "Calories"
+   ],
+   [
+    "36g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "2 tbsp butter, divided",
+   "2 tbsp olive oil, divided",
+   "1 1/2 lb chicken breasts",
+   "1 tsp salt, plus more to taste",
+   "1/2 tsp black pepper",
+   "1 yellow onion, diced",
+   "3 celery stalks, diced",
+   "3 carrots, diced",
+   "1 tbsp Italian seasoning",
+   "1/2 tsp red pepper flakes",
+   "6 garlic cloves, minced",
+   "6 cups low-sodium chicken broth",
+   "2 cups Yukon gold potatoes, diced small",
+   "1 bay leaf",
+   "3/4 cup heavy cream, room temperature",
+   "Juice of 1/2 lemon",
+   "1/4 cup fresh parsley, chopped",
+   "2 tbsp fresh dill, chopped",
+   "12 oz wide egg noodles",
+   "Grated Parmesan, for serving"
+  ],
+  "steps": [
+   "Season the chicken with salt and pepper. Heat half the butter and oil in a large pot and sear 4-5 minutes per side until golden. Set aside.",
+   "Add the remaining butter and oil. Cook the onion, celery and carrots 5-6 minutes until softened.",
+   "Stir in the Italian seasoning, red pepper flakes and garlic; cook 1 minute until fragrant.",
+   "Pour in the broth, scraping up the browned bits. Add the potatoes and bay leaf and bring to a gentle boil.",
+   "Return the chicken, cover and simmer 12-15 minutes, until the potatoes are tender and the chicken is cooked through.",
+   "Meanwhile, cook the egg noodles in salted water until just tender. Drain and set aside.",
+   "Shred the chicken with two forks and return it to the pot. Discard the bay leaf.",
+   "Stir in the cream, lemon juice, parsley and dill. Simmer 2 minutes, season to taste, and serve over the noodles with Parmesan."
+  ],
+  "tip_html": "<strong>Tip:</strong> Cook the egg noodles separately and ladle the soup over them in each bowl - the noodles stay springy and never soak up all the creamy broth.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Creamy Chicken Noodle Soup\", \"description\": \"Cozy creamy chicken noodle soup with shredded chicken, tender potatoes, carrots, fresh herbs and a squeeze of lemon - ready in 35 minutes.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/creamy-chicken-noodle-soup.jpg\", \"recipeCategory\": \"Soup Recipes\", \"prepTime\": \"PT10M\", \"cookTime\": \"PT25M\", \"totalTime\": \"PT35M\", \"recipeYield\": \"4 servings\", \"recipeIngredient\": [\"2 tbsp butter, divided\", \"2 tbsp olive oil, divided\", \"1 1/2 lb chicken breasts\", \"1 tsp salt, plus more to taste\", \"1/2 tsp black pepper\", \"1 yellow onion, diced\", \"3 celery stalks, diced\", \"3 carrots, diced\", \"1 tbsp Italian seasoning\", \"1/2 tsp red pepper flakes\", \"6 garlic cloves, minced\", \"6 cups low-sodium chicken broth\", \"2 cups Yukon gold potatoes, diced small\", \"1 bay leaf\", \"3/4 cup heavy cream, room temperature\", \"Juice of 1/2 lemon\", \"1/4 cup fresh parsley, chopped\", \"2 tbsp fresh dill, chopped\", \"12 oz wide egg noodles\", \"Grated Parmesan, for serving\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Season the chicken with salt and pepper. Heat half the butter and oil in a large pot and sear 4-5 minutes per side until golden. Set aside.\"}, {\"@type\": \"HowToStep\", \"text\": \"Add the remaining butter and oil. Cook the onion, celery and carrots 5-6 minutes until softened.\"}, {\"@type\": \"HowToStep\", \"text\": \"Stir in the Italian seasoning, red pepper flakes and garlic; cook 1 minute until fragrant.\"}, {\"@type\": \"HowToStep\", \"text\": \"Pour in the broth, scraping up the browned bits. Add the potatoes and bay leaf and bring to a gentle boil.\"}, {\"@type\": \"HowToStep\", \"text\": \"Return the chicken, cover and simmer 12-15 minutes, until the potatoes are tender and the chicken is cooked through.\"}, {\"@type\": \"HowToStep\", \"text\": \"Meanwhile, cook the egg noodles in salted water until just tender. Drain and set aside.\"}, {\"@type\": \"HowToStep\", \"text\": \"Shred the chicken with two forks and return it to the pot. Discard the bay leaf.\"}, {\"@type\": \"HowToStep\", \"text\": \"Stir in the cream, lemon juice, parsley and dill. Simmer 2 minutes, season to taste, and serve over the noodles with Parmesan.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"540 kcal\", \"proteinContent\": \"36 g\"}}",
+  "card": {
+   "title": "Creamy Chicken Noodle Soup",
+   "desc": "Cozy creamy chicken noodle soup with shredded chicken, tender potatoes, carrots, fresh herbs and a squeeze of lemon - ready in 35 minutes.",
+   "total": "35 mins",
+   "serves": "4 servings",
+   "cal": "540 kcal"
+  }
+ },
+ {
   "slug": "cornflake-hot-honey-chicken-tenders",
   "title_tag": "Cornflake Hot Honey Chicken Tenders | The Speedy Spoon",
   "meta_description": "Shatteringly crisp cornflake-crusted chicken tenders drizzled with garlic hot honey and served with ranch - sweet, spicy and ready in 35 minutes.",
