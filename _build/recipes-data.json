@@ -1,5 +1,78 @@
 [
  {
+  "slug": "cornflake-hot-honey-chicken-tenders",
+  "title_tag": "Cornflake Hot Honey Chicken Tenders | The Speedy Spoon",
+  "meta_description": "Shatteringly crisp cornflake-crusted chicken tenders drizzled with garlic hot honey and served with ranch - sweet, spicy and ready in 35 minutes.",
+  "category": "Easy Dinner Recipes",
+  "h1": "Cornflake Hot Honey Chicken Tenders",
+  "lede": "Shatteringly crisp cornflake-crusted chicken tenders drizzled with garlic hot honey and served with ranch - sweet, spicy and ready in 35 minutes.",
+  "image": "assets/cornflake-hot-honey-chicken-tenders.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "25 mins",
+    "Cook"
+   ],
+   [
+    "35 mins",
+    "Total"
+   ],
+   [
+    "4 servings",
+    "Serves"
+   ],
+   [
+    "620 kcal",
+    "Calories"
+   ],
+   [
+    "38g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "1 1/2 lb chicken tenders (about 8 pieces)",
+   "1 cup buttermilk",
+   "1 tbsp hot sauce, plus more for the glaze",
+   "1 tsp salt",
+   "1/2 tsp black pepper",
+   "1 tsp garlic powder",
+   "1 tsp smoked paprika",
+   "1/2 cup all-purpose flour",
+   "2 large eggs, beaten with 1 tbsp water",
+   "4 cups cornflakes, crushed into coarse crumbs",
+   "Oil, for frying",
+   "1 tbsp butter",
+   "2 tsp garlic, minced",
+   "1/2 cup honey",
+   "1 tsp apple cider vinegar",
+   "1/2 tsp red pepper flakes",
+   "Ranch dressing, for dipping"
+  ],
+  "steps": [
+   "Whisk the buttermilk with the hot sauce, salt, pepper, garlic powder and smoked paprika. Turn the tenders in it and rest 10 minutes.",
+   "Crush the cornflakes into coarse crumbs - flakes and crumbs, not dust - and put them in a shallow dish.",
+   "Set up the breading station: seasoned flour, beaten eggs, then the crushed cornflakes.",
+   "Coat each tender in flour, dip in egg, then press firmly into the cornflakes so the crust sticks. Rest 5 minutes.",
+   "Heat 2 inches of oil in a heavy pot to 350F. Fry 3-4 tenders at a time for 4-6 minutes, turning once, until deep golden and 165F inside.",
+   "Drain on a wire rack so the crust stays shatteringly crisp.",
+   "Melt the butter, cook the garlic 1 minute, then stir in the honey, hot sauce, vinegar and pepper flakes. Simmer 2-3 minutes until glossy.",
+   "Drizzle the warm hot honey generously over the tenders and serve right away with cold ranch for dipping."
+  ],
+  "tip_html": "<strong>Tip:</strong> Crush the cornflakes coarse, not to dust, and rest the breaded tenders 5 minutes before frying - that is what makes the crust shatteringly crisp.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Cornflake Hot Honey Chicken Tenders\", \"description\": \"Shatteringly crisp cornflake-crusted chicken tenders drizzled with garlic hot honey and served with ranch - sweet, spicy and ready in 35 minutes.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/cornflake-hot-honey-chicken-tenders.jpg\", \"recipeCategory\": \"Easy Dinner Recipes\", \"prepTime\": \"PT10M\", \"cookTime\": \"PT25M\", \"totalTime\": \"PT35M\", \"recipeYield\": \"4 servings\", \"recipeIngredient\": [\"1 1/2 lb chicken tenders (about 8 pieces)\", \"1 cup buttermilk\", \"1 tbsp hot sauce, plus more for the glaze\", \"1 tsp salt\", \"1/2 tsp black pepper\", \"1 tsp garlic powder\", \"1 tsp smoked paprika\", \"1/2 cup all-purpose flour\", \"2 large eggs, beaten with 1 tbsp water\", \"4 cups cornflakes, crushed into coarse crumbs\", \"Oil, for frying\", \"1 tbsp butter\", \"2 tsp garlic, minced\", \"1/2 cup honey\", \"1 tsp apple cider vinegar\", \"1/2 tsp red pepper flakes\", \"Ranch dressing, for dipping\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Whisk the buttermilk with the hot sauce, salt, pepper, garlic powder and smoked paprika. Turn the tenders in it and rest 10 minutes.\"}, {\"@type\": \"HowToStep\", \"text\": \"Crush the cornflakes into coarse crumbs - flakes and crumbs, not dust - and put them in a shallow dish.\"}, {\"@type\": \"HowToStep\", \"text\": \"Set up the breading station: seasoned flour, beaten eggs, then the crushed cornflakes.\"}, {\"@type\": \"HowToStep\", \"text\": \"Coat each tender in flour, dip in egg, then press firmly into the cornflakes so the crust sticks. Rest 5 minutes.\"}, {\"@type\": \"HowToStep\", \"text\": \"Heat 2 inches of oil in a heavy pot to 350F. Fry 3-4 tenders at a time for 4-6 minutes, turning once, until deep golden and 165F inside.\"}, {\"@type\": \"HowToStep\", \"text\": \"Drain on a wire rack so the crust stays shatteringly crisp.\"}, {\"@type\": \"HowToStep\", \"text\": \"Melt the butter, cook the garlic 1 minute, then stir in the honey, hot sauce, vinegar and pepper flakes. Simmer 2-3 minutes until glossy.\"}, {\"@type\": \"HowToStep\", \"text\": \"Drizzle the warm hot honey generously over the tenders and serve right away with cold ranch for dipping.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"620 kcal\", \"proteinContent\": \"38 g\"}}",
+  "card": {
+   "title": "Cornflake Hot Honey Chicken Tenders",
+   "desc": "Shatteringly crisp cornflake-crusted chicken tenders drizzled with garlic hot honey and served with ranch - sweet, spicy and ready in 35 minutes.",
+   "total": "35 mins",
+   "serves": "4 servings",
+   "cal": "620 kcal"
+  }
+ },
+ {
   "slug": "garlic-butter-steak-bites",
   "title_tag": "Garlic Butter Steak Bites | The Speedy Spoon",
   "meta_description": "Juicy steak bites tossed in garlic herb butter over creamy mashed potatoes, with asparagus and garlic bread — ready in 35 minutes.",
