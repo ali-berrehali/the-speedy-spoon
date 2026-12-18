@@ -1,5 +1,79 @@
 [
  {
+  "slug": "sugar-cookie-cinnamon-rolls",
+  "title_tag": "Sugar Cookie Cinnamon Rolls | The Speedy Spoon",
+  "meta_description": "Pillowy sugar cookie cinnamon rolls swirled with cinnamon-sugar filling and sprinkles, baked golden and smothered in cream cheese frosting - 12 rolls, the coziest Christmas bake.",
+  "category": "Breakfast Ideas",
+  "h1": "Sugar Cookie Cinnamon Rolls",
+  "lede": "Pillowy sugar cookie cinnamon rolls swirled with cinnamon-sugar filling and sprinkles, baked golden and smothered in cream cheese frosting - 12 rolls, the coziest Christmas bake.",
+  "image": "assets/sugar-cookie-cinnamon-rolls.jpg",
+  "facts": [
+   [
+    "30 mins",
+    "Prep"
+   ],
+   [
+    "25 mins",
+    "Cook"
+   ],
+   [
+    "1 hr 55",
+    "Total"
+   ],
+   [
+    "12 rolls",
+    "Serves"
+   ],
+   [
+    "520 kcal",
+    "Calories"
+   ],
+   [
+    "7g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "3/4 cup warm milk (110F)",
+   "2 1/4 tsp instant yeast (1 packet)",
+   "1/4 cup granulated sugar",
+   "1 large egg, room temperature",
+   "1/4 cup butter, melted, plus more for the pan",
+   "1 tsp vanilla extract",
+   "1/2 tsp salt",
+   "3 1/2 cups all-purpose flour, plus more for rolling",
+   "1/2 cup butter, very soft (for the filling)",
+   "3/4 cup granulated sugar (for the filling)",
+   "2 tbsp ground cinnamon",
+   "1/4 tsp almond extract (the sugar-cookie secret)",
+   "1/3 cup rainbow sprinkles, plus more on top",
+   "4 oz cream cheese, softened (for the frosting)",
+   "1/4 cup butter, softened (for the frosting)",
+   "1 1/2 cups powdered sugar",
+   "1 tsp vanilla extract (for the frosting)",
+   "2-3 tbsp milk, as needed"
+  ],
+  "steps": [
+   "Whisk the warm milk, yeast and a pinch of the sugar; rest 5 minutes until foamy. Stir in the remaining sugar, egg, melted butter, vanilla and salt.",
+   "Add the flour and knead 6-8 minutes (stand mixer or by hand) until smooth, soft and slightly tacky. Cover and rise in a warm spot about 1 hour, until doubled.",
+   "Beat the soft butter with the sugar, cinnamon and almond extract into a spreadable sugar-cookie filling.",
+   "Roll the dough on a floured surface into a 16x12 inch rectangle. Spread the filling edge to edge and scatter the sprinkles over it.",
+   "Roll up tightly from the long side and cut into 12 even rolls with a serrated knife or unflavoured dental floss.",
+   "Arrange in a buttered 9x13 inch baking dish, cover and rise 30 minutes, until puffy and touching.",
+   "Bake at 350F for 22-26 minutes, until golden on top and cooked through in the centre.",
+   "Beat the cream cheese, butter, powdered sugar, vanilla and milk into a thick frosting. Spread generously over the warm rolls, shower with extra sprinkles and serve."
+  ],
+  "tip_html": "<strong>Tip:</strong> The tiny splash of almond extract in the filling is what makes these taste like a sugar cookie, not just a cinnamon roll - do not skip it, and frost while the rolls are still warm so it melts into every swirl.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Sugar Cookie Cinnamon Rolls\", \"description\": \"Pillowy sugar cookie cinnamon rolls swirled with cinnamon-sugar filling and sprinkles, baked golden and smothered in cream cheese frosting - 12 rolls, the coziest Christmas bake.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/sugar-cookie-cinnamon-rolls.jpg\", \"recipeCategory\": \"Breakfast Ideas\", \"prepTime\": \"PT30M\", \"cookTime\": \"PT25M\", \"totalTime\": \"PT1H55M\", \"recipeYield\": \"12 rolls\", \"recipeIngredient\": [\"3/4 cup warm milk (110F)\", \"2 1/4 tsp instant yeast (1 packet)\", \"1/4 cup granulated sugar\", \"1 large egg, room temperature\", \"1/4 cup butter, melted, plus more for the pan\", \"1 tsp vanilla extract\", \"1/2 tsp salt\", \"3 1/2 cups all-purpose flour, plus more for rolling\", \"1/2 cup butter, very soft (for the filling)\", \"3/4 cup granulated sugar (for the filling)\", \"2 tbsp ground cinnamon\", \"1/4 tsp almond extract (the sugar-cookie secret)\", \"1/3 cup rainbow sprinkles, plus more on top\", \"4 oz cream cheese, softened (for the frosting)\", \"1/4 cup butter, softened (for the frosting)\", \"1 1/2 cups powdered sugar\", \"1 tsp vanilla extract (for the frosting)\", \"2-3 tbsp milk, as needed\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Whisk the warm milk, yeast and a pinch of the sugar; rest 5 minutes until foamy. Stir in the remaining sugar, egg, melted butter, vanilla and salt.\"}, {\"@type\": \"HowToStep\", \"text\": \"Add the flour and knead 6-8 minutes (stand mixer or by hand) until smooth, soft and slightly tacky. Cover and rise in a warm spot about 1 hour, until doubled.\"}, {\"@type\": \"HowToStep\", \"text\": \"Beat the soft butter with the sugar, cinnamon and almond extract into a spreadable sugar-cookie filling.\"}, {\"@type\": \"HowToStep\", \"text\": \"Roll the dough on a floured surface into a 16x12 inch rectangle. Spread the filling edge to edge and scatter the sprinkles over it.\"}, {\"@type\": \"HowToStep\", \"text\": \"Roll up tightly from the long side and cut into 12 even rolls with a serrated knife or unflavoured dental floss.\"}, {\"@type\": \"HowToStep\", \"text\": \"Arrange in a buttered 9x13 inch baking dish, cover and rise 30 minutes, until puffy and touching.\"}, {\"@type\": \"HowToStep\", \"text\": \"Bake at 350F for 22-26 minutes, until golden on top and cooked through in the centre.\"}, {\"@type\": \"HowToStep\", \"text\": \"Beat the cream cheese, butter, powdered sugar, vanilla and milk into a thick frosting. Spread generously over the warm rolls, shower with extra sprinkles and serve.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"520 kcal\", \"proteinContent\": \"7 g\"}}",
+  "card": {
+   "title": "Sugar Cookie Cinnamon Rolls",
+   "desc": "Pillowy sugar cookie cinnamon rolls swirled with cinnamon-sugar filling and sprinkles, baked golden and smothered in cream cheese frosting - 12 rolls, the coziest Christmas bake.",
+   "total": "1 hr 55",
+   "serves": "12 rolls",
+   "cal": "520 kcal"
+  }
+ },
+ {
   "slug": "creamy-chicken-noodle-soup",
   "title_tag": "Creamy Chicken Noodle Soup | The Speedy Spoon",
   "meta_description": "Cozy creamy chicken noodle soup with shredded chicken, tender potatoes, carrots, fresh herbs and a squeeze of lemon - ready in 35 minutes.",
