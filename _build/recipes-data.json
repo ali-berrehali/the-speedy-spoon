@@ -1,5 +1,76 @@
 [
  {
+  "slug": "cinnamon-roll-snickerdoodle-cookies",
+  "title_tag": "Cinnamon Roll Snickerdoodle Cookies | The Speedy Spoon",
+  "meta_description": "Soft, chewy cinnamon roll snickerdoodle cookies with gooey brown-sugar cinnamon pockets hidden inside, rolled in cinnamon sugar and drizzled with vanilla icing - 24 cookies, the Christmas bake everyone saves.",
+  "category": "Breakfast Ideas",
+  "h1": "Cinnamon Roll Snickerdoodle Cookies",
+  "lede": "Soft, chewy cinnamon roll snickerdoodle cookies with gooey brown-sugar cinnamon pockets hidden inside, rolled in cinnamon sugar and drizzled with vanilla icing - 24 cookies, the Christmas bake everyone saves.",
+  "image": "assets/cinnamon-roll-snickerdoodle-cookies.jpg",
+  "facts": [
+   [
+    "25 mins",
+    "Prep"
+   ],
+   [
+    "11 mins",
+    "Cook"
+   ],
+   [
+    "1 hr",
+    "Total"
+   ],
+   [
+    "24 cookies",
+    "Serves"
+   ],
+   [
+    "230 kcal",
+    "Calories"
+   ],
+   [
+    "3g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "6 tbsp butter, softened (for the filling)",
+   "3/4 cup packed brown sugar (for the filling)",
+   "1 1/2 tbsp ground cinnamon (for the filling)",
+   "1 cup butter, softened (for the dough)",
+   "1 3/4 cups granulated sugar",
+   "2 large eggs, room temperature",
+   "2 tsp vanilla extract",
+   "3 1/2 cups all-purpose flour",
+   "1 1/2 tsp cream of tartar",
+   "1 tsp baking soda",
+   "3/4 tsp salt",
+   "1/4 cup granulated sugar (for rolling)",
+   "1 tbsp ground cinnamon (for rolling)",
+   "1 cup powdered sugar (for the icing)",
+   "2-3 tbsp milk (for the icing)",
+   "1/2 tsp vanilla extract (for the icing)"
+  ],
+  "steps": [
+   "Beat the filling butter, brown sugar and cinnamon into a thick paste. Roll into small nickel-sized balls, place on a lined tray and freeze at least 20 minutes, until firm.",
+   "Beat the dough butter and granulated sugar until light and fluffy, about 2 minutes. Beat in the eggs one at a time, then the vanilla.",
+   "Whisk the flour, cream of tartar, baking soda and salt together, then mix into the butter mixture just until a soft dough forms.",
+   "Fold the frozen cinnamon balls gently through the dough so they stay in little pockets - do not overmix or they will smear.",
+   "Stir the rolling sugar and cinnamon together in a small bowl. Scoop the dough into 24 balls, roll each one in the cinnamon sugar and place 2 inches apart on lined baking sheets.",
+   "Bake at 350F for 11-12 minutes, until the edges are set and crackled but the centres still look soft. Cool on the sheet 10 minutes - the cinnamon pockets stay gooey.",
+   "Whisk the powdered sugar, milk and vanilla into a pourable icing and drizzle over the warm cookies. Serve soft, or store airtight up to 5 days."
+  ],
+  "tip_html": "<strong>Tip:</strong> Freeze the cinnamon filling balls until truly firm and fold them in last, gently - that is what keeps the gooey cinnamon-roll pockets inside instead of streaks through the dough. Pull the cookies while the centres still look soft; they finish setting on the hot sheet.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Cinnamon Roll Snickerdoodle Cookies\", \"description\": \"Soft, chewy cinnamon roll snickerdoodle cookies with gooey brown-sugar cinnamon pockets hidden inside, rolled in cinnamon sugar and drizzled with vanilla icing - 24 cookies, the Christmas bake everyone saves.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/cinnamon-roll-snickerdoodle-cookies.jpg\", \"recipeCategory\": \"Breakfast Ideas\", \"prepTime\": \"PT25M\", \"cookTime\": \"PT11M\", \"totalTime\": \"PT1H\", \"recipeYield\": \"24 cookies\", \"recipeIngredient\": [\"6 tbsp butter, softened (for the filling)\", \"3/4 cup packed brown sugar (for the filling)\", \"1 1/2 tbsp ground cinnamon (for the filling)\", \"1 cup butter, softened (for the dough)\", \"1 3/4 cups granulated sugar\", \"2 large eggs, room temperature\", \"2 tsp vanilla extract\", \"3 1/2 cups all-purpose flour\", \"1 1/2 tsp cream of tartar\", \"1 tsp baking soda\", \"3/4 tsp salt\", \"1/4 cup granulated sugar (for rolling)\", \"1 tbsp ground cinnamon (for rolling)\", \"1 cup powdered sugar (for the icing)\", \"2-3 tbsp milk (for the icing)\", \"1/2 tsp vanilla extract (for the icing)\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Beat the filling butter, brown sugar and cinnamon into a thick paste. Roll into small nickel-sized balls, place on a lined tray and freeze at least 20 minutes, until firm.\"}, {\"@type\": \"HowToStep\", \"text\": \"Beat the dough butter and granulated sugar until light and fluffy, about 2 minutes. Beat in the eggs one at a time, then the vanilla.\"}, {\"@type\": \"HowToStep\", \"text\": \"Whisk the flour, cream of tartar, baking soda and salt together, then mix into the butter mixture just until a soft dough forms.\"}, {\"@type\": \"HowToStep\", \"text\": \"Fold the frozen cinnamon balls gently through the dough so they stay in little pockets - do not overmix or they will smear.\"}, {\"@type\": \"HowToStep\", \"text\": \"Stir the rolling sugar and cinnamon together in a small bowl. Scoop the dough into 24 balls, roll each one in the cinnamon sugar and place 2 inches apart on lined baking sheets.\"}, {\"@type\": \"HowToStep\", \"text\": \"Bake at 350F for 11-12 minutes, until the edges are set and crackled but the centres still look soft. Cool on the sheet 10 minutes - the cinnamon pockets stay gooey.\"}, {\"@type\": \"HowToStep\", \"text\": \"Whisk the powdered sugar, milk and vanilla into a pourable icing and drizzle over the warm cookies. Serve soft, or store airtight up to 5 days.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"230 kcal\", \"proteinContent\": \"3 g\"}}",
+  "card": {
+   "title": "Cinnamon Roll Snickerdoodle Cookies",
+   "desc": "Soft, chewy cinnamon roll snickerdoodle cookies with gooey brown-sugar cinnamon pockets hidden inside, rolled in cinnamon sugar and drizzled with vanilla icing - 24 cookies, the Christmas bake everyone saves.",
+   "total": "1 hr",
+   "serves": "24 cookies",
+   "cal": "230 kcal"
+  }
+ },
+ {
   "slug": "sugar-cookie-cinnamon-rolls",
   "title_tag": "Sugar Cookie Cinnamon Rolls | The Speedy Spoon",
   "meta_description": "Pillowy sugar cookie cinnamon rolls swirled with cinnamon-sugar filling and sprinkles, baked golden and smothered in cream cheese frosting - 12 rolls, the coziest Christmas bake.",
