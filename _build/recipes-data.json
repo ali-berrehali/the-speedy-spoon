@@ -1,5 +1,78 @@
 [
  {
+  "slug": "perfect-classic-cinnamon-rolls",
+  "title_tag": "Perfect Classic Cinnamon Rolls | The Speedy Spoon",
+  "meta_description": "Pillowy soft classic cinnamon rolls with a gooey brown-sugar cinnamon swirl, baked in warm cream and smothered in cream cheese frosting - 12 rolls, the Christmas morning bake everyone saves.",
+  "category": "Breakfast Ideas",
+  "h1": "Perfect Classic Cinnamon Rolls",
+  "lede": "Pillowy soft classic cinnamon rolls with a gooey brown-sugar cinnamon swirl, baked in warm cream and smothered in cream cheese frosting - 12 rolls, the Christmas morning bake everyone saves.",
+  "image": "assets/perfect-classic-cinnamon-rolls.jpg",
+  "facts": [
+   [
+    "35 mins",
+    "Prep"
+   ],
+   [
+    "28 mins",
+    "Cook"
+   ],
+   [
+    "2 hrs 30",
+    "Total"
+   ],
+   [
+    "12 rolls",
+    "Serves"
+   ],
+   [
+    "540 kcal",
+    "Calories"
+   ],
+   [
+    "8g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "3/4 cup warm milk (110F)",
+   "2 1/2 tsp active dry yeast",
+   "1/2 cup granulated sugar, divided",
+   "1/2 cup Greek yogurt, room temp",
+   "1/2 cup salted butter, very soft",
+   "2 large eggs, room temperature",
+   "1 tsp vanilla extract",
+   "4 1/2 cups bread flour",
+   "1 tsp salt",
+   "1/2 cup salted butter, softened (filling)",
+   "1 cup packed light brown sugar (filling)",
+   "2 tbsp ground cinnamon (filling)",
+   "1/2 cup heavy cream, warmed",
+   "8 oz cream cheese, softened (frosting)",
+   "1/4 cup salted butter, softened (frosting)",
+   "1 3/4 cups powdered sugar (frosting)",
+   "1 tsp vanilla extract (frosting)"
+  ],
+  "steps": [
+   "Stir the warm milk, yeast and 1 tablespoon of the sugar together and let sit 5-10 minutes, until foamy.",
+   "Add the remaining sugar, Greek yogurt, very soft butter, eggs and vanilla. Mix in the bread flour and salt, then knead 8-10 minutes until smooth, soft and slightly tacky.",
+   "Cover and let the dough rise in a warm place about 1 hour, until doubled.",
+   "Beat the filling butter, brown sugar and cinnamon into a thick spreadable paste.",
+   "Roll the dough into a large rectangle, spread the cinnamon filling edge to edge, then roll up tightly from the long side and cut into 12 rolls.",
+   "Arrange the rolls in a greased 9x13-inch baking dish, cover and let rise 30-45 minutes, until puffy and touching.",
+   "Pour the warmed heavy cream evenly over the rolls and bake at 350F for 25-30 minutes, until golden and bubbling at the edges.",
+   "Beat the cream cheese, butter, powdered sugar and vanilla until fluffy. Spread over the warm rolls so it melts into every swirl, then serve."
+  ],
+  "tip_html": "<strong>Tip:</strong> The warm cream poured over the proofed rolls is the secret - it steams the dough from below so the centres stay pillowy and gooey instead of drying out. Frost while the rolls are still warm so the cream cheese frosting melts down into every swirl.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Perfect Classic Cinnamon Rolls\", \"description\": \"Pillowy soft classic cinnamon rolls with a gooey brown-sugar cinnamon swirl, baked in warm cream and smothered in cream cheese frosting - 12 rolls, the Christmas morning bake everyone saves.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/perfect-classic-cinnamon-rolls.jpg\", \"recipeCategory\": \"Breakfast Ideas\", \"prepTime\": \"PT35M\", \"cookTime\": \"PT28M\", \"totalTime\": \"PT2H30M\", \"recipeYield\": \"12 rolls\", \"recipeIngredient\": [\"3/4 cup warm milk (110F)\", \"2 1/2 tsp active dry yeast\", \"1/2 cup granulated sugar, divided\", \"1/2 cup Greek yogurt, room temp\", \"1/2 cup salted butter, very soft\", \"2 large eggs, room temperature\", \"1 tsp vanilla extract\", \"4 1/2 cups bread flour\", \"1 tsp salt\", \"1/2 cup salted butter, softened (filling)\", \"1 cup packed light brown sugar (filling)\", \"2 tbsp ground cinnamon (filling)\", \"1/2 cup heavy cream, warmed\", \"8 oz cream cheese, softened (frosting)\", \"1/4 cup salted butter, softened (frosting)\", \"1 3/4 cups powdered sugar (frosting)\", \"1 tsp vanilla extract (frosting)\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Stir the warm milk, yeast and 1 tablespoon of the sugar together and let sit 5-10 minutes, until foamy.\"}, {\"@type\": \"HowToStep\", \"text\": \"Add the remaining sugar, Greek yogurt, very soft butter, eggs and vanilla. Mix in the bread flour and salt, then knead 8-10 minutes until smooth, soft and slightly tacky.\"}, {\"@type\": \"HowToStep\", \"text\": \"Cover and let the dough rise in a warm place about 1 hour, until doubled.\"}, {\"@type\": \"HowToStep\", \"text\": \"Beat the filling butter, brown sugar and cinnamon into a thick spreadable paste.\"}, {\"@type\": \"HowToStep\", \"text\": \"Roll the dough into a large rectangle, spread the cinnamon filling edge to edge, then roll up tightly from the long side and cut into 12 rolls.\"}, {\"@type\": \"HowToStep\", \"text\": \"Arrange the rolls in a greased 9x13-inch baking dish, cover and let rise 30-45 minutes, until puffy and touching.\"}, {\"@type\": \"HowToStep\", \"text\": \"Pour the warmed heavy cream evenly over the rolls and bake at 350F for 25-30 minutes, until golden and bubbling at the edges.\"}, {\"@type\": \"HowToStep\", \"text\": \"Beat the cream cheese, butter, powdered sugar and vanilla until fluffy. Spread over the warm rolls so it melts into every swirl, then serve.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"540 kcal\", \"proteinContent\": \"8 g\"}}",
+  "card": {
+   "title": "Perfect Classic Cinnamon Rolls",
+   "desc": "Pillowy soft classic cinnamon rolls with a gooey brown-sugar cinnamon swirl, baked in warm cream and smothered in cream cheese frosting - 12 rolls, the Christmas morning bake everyone saves.",
+   "total": "2 hrs 30",
+   "serves": "12 rolls",
+   "cal": "540 kcal"
+  }
+ },
+ {
   "slug": "cinnamon-roll-snickerdoodle-cookies",
   "title_tag": "Cinnamon Roll Snickerdoodle Cookies | The Speedy Spoon",
   "meta_description": "Soft, chewy cinnamon roll snickerdoodle cookies with gooey brown-sugar cinnamon pockets hidden inside, rolled in cinnamon sugar and drizzled with vanilla icing - 24 cookies, the Christmas bake everyone saves.",
