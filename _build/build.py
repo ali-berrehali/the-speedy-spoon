@@ -327,6 +327,60 @@ def build_home():
     write("index.html", out)
 
 
+SCALER_JS = r"""
+(function(){
+  var spans = document.querySelectorAll('.ingredients li label span');
+  function parseQty(t){
+    var m = t.match(/^(\d+)\s+(\d+)\/(\d+)\s*(.*)$/);
+    if(m) return {v: parseInt(m[1]) + parseInt(m[2])/parseInt(m[3]), rest: m[4]};
+    m = t.match(/^(\d+)\/(\d+)\s*(.*)$/);
+    if(m) return {v: parseInt(m[1])/parseInt(m[2]), rest: m[3]};
+    m = t.match(/^(\d+(?:\.\d+)?)\s*(.*)$/);
+    if(m) return {v: parseFloat(m[1]), rest: m[2]};
+    return null;
+  }
+  function fmt(v){
+    var whole = Math.floor(v + 1e-9), frac = v - whole;
+    var dens = [2,3,4,8], best = null, bestErr = 1;
+    for(var i=0;i<dens.length;i++){
+      var num = Math.round(frac*dens[i]);
+      if(num===0) continue;
+      var err = Math.abs(frac - num/dens[i]);
+      if(err < bestErr){ bestErr = err; best = [num, dens[i]]; }
+    }
+    if(!best || bestErr > 0.02){
+      var r = Math.round(v*100)/100;
+      return String(r);
+    }
+    if(best[0] === best[1]){ whole += 1; best = null; }
+    if(!best) return String(whole);
+    var g = best[0], d = best[1];
+    for(var k=2;k<=g;k++){ while(g%k===0 && d%k===0){ g/=k; d/=k; } }
+    return (whole ? whole + ' ' : '') + g + '/' + d;
+  }
+  function scaleLine(orig, mult){
+    if(mult === 1) return orig;
+    var range = orig.match(/^(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\s*(.*)$/);
+    if(range) return fmt(parseFloat(range[1])*mult) + '-' + fmt(parseFloat(range[2])*mult) + ' ' + range[3];
+    var q = parseQty(orig);
+    if(!q) return orig;
+    return fmt(q.v*mult) + (q.rest ? ' ' + q.rest : '');
+  }
+  spans.forEach(function(sp){ sp.dataset.orig = sp.textContent; });
+  document.querySelectorAll('.scaler button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var mult = parseFloat(btn.dataset.mult);
+      document.querySelectorAll('.scaler button').forEach(function(b){
+        b.classList.toggle('is-active', b === btn);
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      spans.forEach(function(sp){ sp.textContent = scaleLine(sp.dataset.orig, mult); });
+    });
+  });
+})();
+"""
+
+
 def build_recipe(i, r):
     p = "../"
     c = r["card"]
@@ -381,7 +435,7 @@ def build_recipe(i, r):
 </div>
 </div>
 <ul class="rc-times">{times}</ul>
-<div class="rc-section"><h3>Ingredients</h3><ul class="ingredients">{ings}</ul></div>
+<div class="rc-section"><h3>Ingredients</h3><div class="scaler no-print" role="group" aria-label="Scale recipe quantities"><span class="scaler-label">Scale it:</span><button type="button" data-mult="1" class="is-active" aria-pressed="true">1x</button><button type="button" data-mult="2" aria-pressed="false">2x</button><button type="button" data-mult="3" aria-pressed="false">3x</button></div><ul class="ingredients">{ings}</ul></div>
 <div class="rc-section"><h3>Instructions</h3><ol class="steps">{steps}</ol></div>
 <div class="rc-section"><h3>Notes</h3><div class="tip">{icon("bulb")}<p>{r["tip_html"]}</p></div></div>
 <div class="rc-section"><h3>Nutrition</h3><ul class="nutrition">{nutrition}</ul></div>
@@ -405,7 +459,7 @@ def build_recipe(i, r):
 </main>
 <script type="application/ld+json">{r["jsonld"]}</script>
 """
-    out += footer(p, "document.querySelectorAll('.js-print').forEach(function(b){b.addEventListener('click',function(){window.print();});});\n")
+    out += footer(p, "document.querySelectorAll('.js-print').forEach(function(b){b.addEventListener('click',function(){window.print();});});\n" + SCALER_JS)
     write(path, out)
 
 

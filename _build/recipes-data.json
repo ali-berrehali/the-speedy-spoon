@@ -1,5 +1,83 @@
 [
  {
+  "slug": "cinnamon-roll-banana-bread",
+  "title_tag": "Cinnamon Roll Banana Bread | The Speedy Spoon",
+  "meta_description": "A moist banana bread loaf with a cinnamon-sugar layer baked through the middle, finished with buttercream frosting and a cinnamon swirl - a cinnamon roll in loaf form, made with basic pantry ingredients.",
+  "category": "Breakfast Ideas",
+  "h1": "Cinnamon Roll Banana Bread",
+  "lede": "A moist banana bread loaf with a cinnamon-sugar layer baked through the middle, finished with buttercream frosting and a cinnamon swirl - a cinnamon roll in loaf form, made with basic pantry ingredients.",
+  "image": "assets/cinnamon-roll-banana-bread.jpg",
+  "facts": [
+   [
+    "15 mins",
+    "Prep"
+   ],
+   [
+    "55 mins",
+    "Cook"
+   ],
+   [
+    "1 hr 10",
+    "Total"
+   ],
+   [
+    "10 slices",
+    "Serves"
+   ],
+   [
+    "350 kcal",
+    "Calories"
+   ],
+   [
+    "4g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "3 ripe bananas, mashed",
+   "5 tbsp unsalted butter, melted",
+   "1 large egg",
+   "1/4 cup Greek yogurt or sour cream",
+   "1/2 cup brown sugar",
+   "1/4 cup granulated sugar",
+   "1 tsp vanilla extract",
+   "1 1/4 cups all-purpose flour",
+   "1 tsp baking soda",
+   "1 tsp ground cinnamon",
+   "1/4 tsp salt",
+   "1/3 cup brown sugar (cinnamon layer)",
+   "2 1/2 tbsp all-purpose flour (cinnamon layer)",
+   "2 tsp ground cinnamon (cinnamon layer)",
+   "1/4 cup light brown sugar, packed (swirl topping)",
+   "2 tbsp unsalted butter (swirl topping)",
+   "1 tbsp ground cinnamon (swirl topping)",
+   "1 1/2 tbsp heavy cream (swirl topping)",
+   "1/2 tsp vanilla extract (swirl topping)",
+   "1 tbsp unsalted butter, softened (frosting)",
+   "1 cup powdered sugar (frosting)",
+   "1/2 tsp vanilla extract (frosting)",
+   "2 tbsp heavy cream (frosting)"
+  ],
+  "steps": [
+   "Heat the oven to 375F. Grease a 9x5-inch loaf pan and line the bottom with parchment paper.",
+   "Mash the bananas in a large bowl until mostly smooth. Whisk in the melted butter and Greek yogurt, then the brown sugar, granulated sugar, egg and vanilla until combined.",
+   "Fold in the flour, baking soda, cinnamon and salt just until no dry streaks remain - do not overmix, or the loaf turns dense.",
+   "Stir the cinnamon layer ingredients together in a small bowl. Pour half the batter into the loaf pan, sprinkle the cinnamon layer evenly over it, then spread the rest of the batter on top.",
+   "Bake 45-55 minutes, until deep golden and a toothpick pushed into the centre comes out clean or with a few moist crumbs. Tent loosely with foil if the top browns too fast.",
+   "While the loaf cools in the pan, melt the swirl topping butter with the light brown sugar and cinnamon in a small saucepan, then stir in the cream and vanilla until smooth. Beat the frosting butter, powdered sugar, vanilla and cream until spreadable.",
+   "Spread the frosting over the warm loaf, drizzle the cinnamon swirl over the top and drag a knife through it once or twice to marble it. Cool 15 minutes, then slice thick and serve."
+  ],
+  "tip_html": "<strong>Tip:</strong> The riper the bananas, the sweeter and moister the loaf - fully spotted or mostly brown skins are perfect. Swirl the topping only once or twice with the knife so the cinnamon ribbons stay visible in every slice instead of mixing into the frosting.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Cinnamon Roll Banana Bread\", \"description\": \"A moist banana bread loaf with a cinnamon-sugar layer baked through the middle, finished with buttercream frosting and a cinnamon swirl - a cinnamon roll in loaf form, made with basic pantry ingredients.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/cinnamon-roll-banana-bread.jpg\", \"recipeCategory\": \"Breakfast Ideas\", \"prepTime\": \"PT15M\", \"cookTime\": \"PT55M\", \"totalTime\": \"PT1H10M\", \"recipeYield\": \"10 slices\", \"recipeIngredient\": [\"3 ripe bananas, mashed\", \"5 tbsp unsalted butter, melted\", \"1 large egg\", \"1/4 cup Greek yogurt or sour cream\", \"1/2 cup brown sugar\", \"1/4 cup granulated sugar\", \"1 tsp vanilla extract\", \"1 1/4 cups all-purpose flour\", \"1 tsp baking soda\", \"1 tsp ground cinnamon\", \"1/4 tsp salt\", \"1/3 cup brown sugar (cinnamon layer)\", \"2 1/2 tbsp all-purpose flour (cinnamon layer)\", \"2 tsp ground cinnamon (cinnamon layer)\", \"1/4 cup light brown sugar, packed (swirl topping)\", \"2 tbsp unsalted butter (swirl topping)\", \"1 tbsp ground cinnamon (swirl topping)\", \"1 1/2 tbsp heavy cream (swirl topping)\", \"1/2 tsp vanilla extract (swirl topping)\", \"1 tbsp unsalted butter, softened (frosting)\", \"1 cup powdered sugar (frosting)\", \"1/2 tsp vanilla extract (frosting)\", \"2 tbsp heavy cream (frosting)\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Heat the oven to 375F. Grease a 9x5-inch loaf pan and line the bottom with parchment paper.\"}, {\"@type\": \"HowToStep\", \"text\": \"Mash the bananas in a large bowl until mostly smooth. Whisk in the melted butter and Greek yogurt, then the brown sugar, granulated sugar, egg and vanilla until combined.\"}, {\"@type\": \"HowToStep\", \"text\": \"Fold in the flour, baking soda, cinnamon and salt just until no dry streaks remain - do not overmix, or the loaf turns dense.\"}, {\"@type\": \"HowToStep\", \"text\": \"Stir the cinnamon layer ingredients together in a small bowl. Pour half the batter into the loaf pan, sprinkle the cinnamon layer evenly over it, then spread the rest of the batter on top.\"}, {\"@type\": \"HowToStep\", \"text\": \"Bake 45-55 minutes, until deep golden and a toothpick pushed into the centre comes out clean or with a few moist crumbs. Tent loosely with foil if the top browns too fast.\"}, {\"@type\": \"HowToStep\", \"text\": \"While the loaf cools in the pan, melt the swirl topping butter with the light brown sugar and cinnamon in a small saucepan, then stir in the cream and vanilla until smooth. Beat the frosting butter, powdered sugar, vanilla and cream until spreadable.\"}, {\"@type\": \"HowToStep\", \"text\": \"Spread the frosting over the warm loaf, drizzle the cinnamon swirl over the top and drag a knife through it once or twice to marble it. Cool 15 minutes, then slice thick and serve.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"350 kcal\", \"proteinContent\": \"4 g\"}}",
+  "card": {
+   "title": "Cinnamon Roll Banana Bread",
+   "desc": "A moist banana bread loaf with a cinnamon-sugar layer baked through the middle, finished with buttercream frosting and a cinnamon swirl - a cinnamon roll in loaf form, made with basic pantry ingredients.",
+   "total": "1 hr 10",
+   "serves": "10 slices",
+   "cal": "350 kcal"
+  }
+ },
+ {
   "slug": "apple-fritter-bread",
   "title_tag": "Apple Fritter Bread | The Speedy Spoon",
   "meta_description": "A cozy apple fritter bread loaf with a cinnamon-sugar swirl and tender apple pieces in every slice, finished with a simple vanilla glaze - made with basic pantry ingredients.",

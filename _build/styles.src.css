@@ -307,3 +307,9 @@ a.pill:hover{background:var(--accent);color:#fff}
   .rc-foot{background:none;border-top:1px solid #ccc}
   a{color:#000;text-decoration:none}
 }
+
+/* ---------- ingredient scaler ---------- */
+.scaler{display:flex;align-items:center;gap:8px;margin:4px 0 10px}
+.scaler-label{font-size:14.5px;font-weight:600;color:var(--muted,#8C7666)}
+.scaler button{min-height:38px;min-width:52px;padding:6px 14px;border-radius:999px;border:2px solid #CDB4A0;background:#fff;font-size:15px;font-weight:700;cursor:pointer;color:inherit}
+.scaler button.is-active{background:var(--accent);border-color:var(--accent);color:#fff}
