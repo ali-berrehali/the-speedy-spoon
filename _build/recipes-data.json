@@ -1,5 +1,81 @@
 [
  {
+  "slug": "apple-cider-donut-loaf",
+  "title_tag": "Apple Cider Donut Loaf | The Speedy Spoon",
+  "meta_description": "Everything you love about a cinnamon-sugar cider donut, baked as one sliceable loaf - reduced apple cider in the batter, a cinnamon sugar coat on every side and a glossy cider glaze over thick slices.",
+  "category": "Breakfast Ideas",
+  "h1": "Apple Cider Donut Loaf",
+  "lede": "Everything you love about a cinnamon-sugar cider donut, baked as one sliceable loaf - reduced apple cider in the batter, a cinnamon sugar coat on every side and a glossy cider glaze over thick slices.",
+  "image": "assets/apple-cider-donut-loaf.jpg",
+  "facts": [
+   [
+    "20 mins",
+    "Prep"
+   ],
+   [
+    "55 mins",
+    "Cook"
+   ],
+   [
+    "1 hr 15",
+    "Total"
+   ],
+   [
+    "10 slices",
+    "Serves"
+   ],
+   [
+    "320 kcal",
+    "Calories"
+   ],
+   [
+    "4g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "1 cup apple cider, reduced to 1/3 cup plus 1 tbsp",
+   "1 3/4 cups all-purpose flour",
+   "1 1/2 tsp baking powder",
+   "1/2 tsp baking soda",
+   "1/2 tsp salt",
+   "1 1/2 tsp ground cinnamon",
+   "1/4 tsp ground nutmeg",
+   "1/2 cup unsalted butter, melted and cooled",
+   "1/2 cup granulated sugar",
+   "1/4 cup light brown sugar",
+   "2 large eggs, room temperature",
+   "1 tsp vanilla extract",
+   "2 tbsp whole milk",
+   "1/4 cup Greek yogurt or sour cream",
+   "1/4 cup granulated sugar (cinnamon sugar coating)",
+   "1 1/2 tsp ground cinnamon (cinnamon sugar coating)",
+   "2 tbsp unsalted butter, melted (cinnamon sugar coating)",
+   "3/4 cup powdered sugar (cider glaze)",
+   "1 tbsp reduced apple cider (cider glaze)",
+   "1/2 tsp vanilla extract (cider glaze)"
+  ],
+  "steps": [
+   "Pour the apple cider into a small saucepan and simmer over medium heat until reduced to about 1/3 cup plus 1 tablespoon. Cool completely, then set aside 1 tablespoon of the reduced cider for the glaze.",
+   "Heat the oven to 350F. Grease a 9x5-inch loaf pan and line it with parchment paper, leaving an overhang for lifting.",
+   "Whisk the flour, baking powder, baking soda, salt, cinnamon and nutmeg together in a medium bowl.",
+   "In a large bowl, whisk the melted butter with both sugars until smooth and pale. Whisk in the eggs and vanilla, then the 1/3 cup reduced cider, Greek yogurt and milk until smooth.",
+   "Fold the dry ingredients into the wet just until combined - do not overmix. Scrape the batter into the loaf pan and smooth the top.",
+   "Bake 50-55 minutes, until deep golden and a toothpick pushed into the centre comes out clean or with a few moist crumbs. Cool in the pan 15 minutes, then lift out and cool completely on a rack.",
+   "Brush the cooled loaf all over with the melted coating butter, then roll it in the cinnamon sugar until every side is coated, like a cider donut.",
+   "Whisk the powdered sugar, reserved reduced cider and vanilla into a smooth glaze. Slice the loaf thick, drizzle the glaze over the slices and serve."
+  ],
+  "tip_html": "<strong>Tip:</strong> Reducing the cider is the whole trick - it concentrates the apple flavour so the loaf tastes like a real cider donut, not just a spice cake. Coat the loaf only once it is completely cool, or the cinnamon sugar melts instead of staying crisp.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Apple Cider Donut Loaf\", \"description\": \"Everything you love about a cinnamon-sugar cider donut, baked as one sliceable loaf - reduced apple cider in the batter, a cinnamon sugar coat on every side and a glossy cider glaze over thick slices.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/apple-cider-donut-loaf.jpg\", \"recipeCategory\": \"Breakfast Ideas\", \"prepTime\": \"PT20M\", \"cookTime\": \"PT55M\", \"totalTime\": \"PT1H15M\", \"recipeYield\": \"10 slices\", \"recipeIngredient\": [\"1 cup apple cider, reduced to 1/3 cup plus 1 tbsp\", \"1 3/4 cups all-purpose flour\", \"1 1/2 tsp baking powder\", \"1/2 tsp baking soda\", \"1/2 tsp salt\", \"1 1/2 tsp ground cinnamon\", \"1/4 tsp ground nutmeg\", \"1/2 cup unsalted butter, melted and cooled\", \"1/2 cup granulated sugar\", \"1/4 cup light brown sugar\", \"2 large eggs, room temperature\", \"1 tsp vanilla extract\", \"2 tbsp whole milk\", \"1/4 cup Greek yogurt or sour cream\", \"1/4 cup granulated sugar (cinnamon sugar coating)\", \"1 1/2 tsp ground cinnamon (cinnamon sugar coating)\", \"2 tbsp unsalted butter, melted (cinnamon sugar coating)\", \"3/4 cup powdered sugar (cider glaze)\", \"1 tbsp reduced apple cider (cider glaze)\", \"1/2 tsp vanilla extract (cider glaze)\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Pour the apple cider into a small saucepan and simmer over medium heat until reduced to about 1/3 cup plus 1 tablespoon. Cool completely, then set aside 1 tablespoon of the reduced cider for the glaze.\"}, {\"@type\": \"HowToStep\", \"text\": \"Heat the oven to 350F. Grease a 9x5-inch loaf pan and line it with parchment paper, leaving an overhang for lifting.\"}, {\"@type\": \"HowToStep\", \"text\": \"Whisk the flour, baking powder, baking soda, salt, cinnamon and nutmeg together in a medium bowl.\"}, {\"@type\": \"HowToStep\", \"text\": \"In a large bowl, whisk the melted butter with both sugars until smooth and pale. Whisk in the eggs and vanilla, then the 1/3 cup reduced cider, Greek yogurt and milk until smooth.\"}, {\"@type\": \"HowToStep\", \"text\": \"Fold the dry ingredients into the wet just until combined - do not overmix. Scrape the batter into the loaf pan and smooth the top.\"}, {\"@type\": \"HowToStep\", \"text\": \"Bake 50-55 minutes, until deep golden and a toothpick pushed into the centre comes out clean or with a few moist crumbs. Cool in the pan 15 minutes, then lift out and cool completely on a rack.\"}, {\"@type\": \"HowToStep\", \"text\": \"Brush the cooled loaf all over with the melted coating butter, then roll it in the cinnamon sugar until every side is coated, like a cider donut.\"}, {\"@type\": \"HowToStep\", \"text\": \"Whisk the powdered sugar, reserved reduced cider and vanilla into a smooth glaze. Slice the loaf thick, drizzle the glaze over the slices and serve.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"320 kcal\", \"proteinContent\": \"4 g\"}}",
+  "card": {
+   "title": "Apple Cider Donut Loaf",
+   "desc": "Everything you love about a cinnamon-sugar cider donut, baked as one sliceable loaf - reduced apple cider in the batter, a cinnamon sugar coat on every side and a glossy cider glaze over thick slices.",
+   "total": "1 hr 15",
+   "serves": "10 slices",
+   "cal": "320 kcal"
+  }
+ },
+ {
   "slug": "cinnamon-roll-banana-bread",
   "title_tag": "Cinnamon Roll Banana Bread | The Speedy Spoon",
   "meta_description": "A moist banana bread loaf with a cinnamon-sugar layer baked through the middle, finished with buttercream frosting and a cinnamon swirl - a cinnamon roll in loaf form, made with basic pantry ingredients.",
