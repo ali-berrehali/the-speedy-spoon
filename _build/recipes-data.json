@@ -1,5 +1,64 @@
 [
  {
+  "slug": "gooey-canned-cinnamon-rolls",
+  "title_tag": "Gooey Canned Cinnamon Rolls | The Speedy Spoon",
+  "meta_description": "The viral canned cinnamon roll hack: refrigerated rolls baked in a heavy cream bath under cinnamon brown-sugar butter, so they come out soft, gooey and homemade-tasting in 40 minutes - no dough, no rising.",
+  "category": "Breakfast Ideas",
+  "h1": "Gooey Canned Cinnamon Rolls",
+  "lede": "The viral canned cinnamon roll hack: refrigerated rolls baked in a heavy cream bath under cinnamon brown-sugar butter, so they come out soft, gooey and homemade-tasting in 40 minutes - no dough, no rising.",
+  "image": "assets/gooey-canned-cinnamon-rolls.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "30 mins",
+    "Cook"
+   ],
+   [
+    "40 mins",
+    "Total"
+   ],
+   [
+    "8 rolls",
+    "Serves"
+   ],
+   [
+    "420 kcal",
+    "Calories"
+   ],
+   [
+    "5g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "1 can refrigerated cinnamon rolls (8 rolls), icing reserved",
+   "1/2 cup heavy cream, room temperature",
+   "1/2 cup unsalted butter, melted",
+   "1/2 cup packed light brown sugar",
+   "1 tbsp ground cinnamon",
+   "1/4 tsp fine salt"
+  ],
+  "steps": [
+   "Heat the oven to 350F. Grease a 9-inch square baking dish.",
+   "Arrange the cinnamon rolls in the dish, leaving a little space between them. Pour the heavy cream over and around the rolls so it pools in the bottom.",
+   "Stir the melted butter, brown sugar, cinnamon and salt together until it looks like wet sand. Spoon the mixture evenly over every roll.",
+   "Bake 25-30 minutes, until the rolls are puffed and golden and the cream is bubbling thickly around the edges.",
+   "Rest 5 minutes, then spread the reserved icing over the warm rolls so it melts into every swirl. Serve warm and gooey."
+  ],
+  "tip_html": "<strong>Tip:</strong> The heavy cream is the whole trick - it steams the rolls from below so the centers stay soft and gooey instead of drying out. Room-temperature cream works best; cold cream can slow the bake.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Gooey Canned Cinnamon Rolls\", \"description\": \"The viral canned cinnamon roll hack: refrigerated rolls baked in a heavy cream bath under cinnamon brown-sugar butter, so they come out soft, gooey and homemade-tasting in 40 minutes - no dough, no rising.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/gooey-canned-cinnamon-rolls.jpg\", \"recipeCategory\": \"Breakfast Ideas\", \"prepTime\": \"PT10M\", \"cookTime\": \"PT30M\", \"totalTime\": \"PT40M\", \"recipeYield\": \"8 rolls\", \"recipeIngredient\": [\"1 can refrigerated cinnamon rolls (8 rolls), icing reserved\", \"1/2 cup heavy cream, room temperature\", \"1/2 cup unsalted butter, melted\", \"1/2 cup packed light brown sugar\", \"1 tbsp ground cinnamon\", \"1/4 tsp fine salt\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Heat the oven to 350F. Grease a 9-inch square baking dish.\"}, {\"@type\": \"HowToStep\", \"text\": \"Arrange the cinnamon rolls in the dish, leaving a little space between them. Pour the heavy cream over and around the rolls so it pools in the bottom.\"}, {\"@type\": \"HowToStep\", \"text\": \"Stir the melted butter, brown sugar, cinnamon and salt together until it looks like wet sand. Spoon the mixture evenly over every roll.\"}, {\"@type\": \"HowToStep\", \"text\": \"Bake 25-30 minutes, until the rolls are puffed and golden and the cream is bubbling thickly around the edges.\"}, {\"@type\": \"HowToStep\", \"text\": \"Rest 5 minutes, then spread the reserved icing over the warm rolls so it melts into every swirl. Serve warm and gooey.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"420 kcal\", \"proteinContent\": \"5 g\"}}",
+  "card": {
+   "title": "Gooey Canned Cinnamon Rolls",
+   "desc": "The viral canned cinnamon roll hack: refrigerated rolls baked in a heavy cream bath under cinnamon brown-sugar butter, so they come out soft, gooey and homemade-tasting in 40 minutes - no dough, no rising.",
+   "total": "40 mins",
+   "serves": "8 rolls",
+   "cal": "420 kcal"
+  }
+ },
+ {
   "slug": "christmas-crack",
   "title_tag": "Christmas Crack (Saltine Toffee Bark) | The Speedy Spoon",
   "meta_description": "Salty saltines, buttery toffee and glossy chocolate in one addictive bark - 15 minutes of work, then a quick chill, no candy thermometer needed.",
