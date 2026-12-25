@@ -1,5 +1,65 @@
 [
  {
+  "slug": "hot-chocolate-dip",
+  "title_tag": "Hot Chocolate Dip | The Speedy Spoon",
+  "meta_description": "The viral no-bake hot chocolate dip: whipped topping and marshmallow creme folded with hot cocoa mix into a fluffy, scoopable dip that tastes like a mug of cocoa - three ingredients, 10 minutes, no stove.",
+  "category": "Breakfast Ideas",
+  "h1": "Hot Chocolate Dip",
+  "lede": "The viral no-bake hot chocolate dip: whipped topping and marshmallow creme folded with hot cocoa mix into a fluffy, scoopable dip that tastes like a mug of cocoa - three ingredients, 10 minutes, no stove.",
+  "image": "assets/hot-chocolate-dip.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "0 mins",
+    "Cook"
+   ],
+   [
+    "10 mins",
+    "Total"
+   ],
+   [
+    "10 servings",
+    "Serves"
+   ],
+   [
+    "210 kcal",
+    "Calories"
+   ],
+   [
+    "2g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "1 tub (8 oz) whipped topping, thawed",
+   "1 jar (7 oz) marshmallow creme",
+   "2 packets hot cocoa mix (about 1/2 cup)",
+   "1/2 cup mini marshmallows",
+   "2 tbsp chocolate shavings",
+   "1 tbsp crushed candy canes",
+   "Graham crackers, pretzels, cookies and strawberries, for dipping"
+  ],
+  "steps": [
+   "Add the thawed whipped topping, marshmallow creme and hot cocoa mix to a large bowl.",
+   "Fold gently with a spatula until the color is even and no white streaks remain. Fold, do not stir hard, so the dip stays fluffy.",
+   "Spoon the dip into a mug or serving bowl and smooth the top with the back of a spoon.",
+   "Scatter the mini marshmallows, chocolate shavings and crushed candy canes over the top.",
+   "Serve at once with graham crackers, pretzels, cookies and strawberries for dipping. Chill 30 minutes first if you want a firmer scoop."
+  ],
+  "tip_html": "<strong>Tip:</strong> Fold, do not stir - gentle folding keeps the whipped topping airy so the dip stays fluffy and scoopable instead of turning runny. Thaw the topping fully first so it folds in without lumps.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Hot Chocolate Dip\", \"description\": \"The viral no-bake hot chocolate dip: whipped topping and marshmallow creme folded with hot cocoa mix into a fluffy, scoopable dip that tastes like a mug of cocoa - three ingredients, 10 minutes, no stove.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/hot-chocolate-dip.jpg\", \"recipeCategory\": \"Breakfast Ideas\", \"prepTime\": \"PT10M\", \"cookTime\": \"PT0M\", \"totalTime\": \"PT10M\", \"recipeYield\": \"10 servings\", \"recipeIngredient\": [\"1 tub (8 oz) whipped topping, thawed\", \"1 jar (7 oz) marshmallow creme\", \"2 packets hot cocoa mix (about 1/2 cup)\", \"1/2 cup mini marshmallows\", \"2 tbsp chocolate shavings\", \"1 tbsp crushed candy canes\", \"Graham crackers, pretzels, cookies and strawberries, for dipping\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Add the thawed whipped topping, marshmallow creme and hot cocoa mix to a large bowl.\"}, {\"@type\": \"HowToStep\", \"text\": \"Fold gently with a spatula until the color is even and no white streaks remain. Fold, do not stir hard, so the dip stays fluffy.\"}, {\"@type\": \"HowToStep\", \"text\": \"Spoon the dip into a mug or serving bowl and smooth the top with the back of a spoon.\"}, {\"@type\": \"HowToStep\", \"text\": \"Scatter the mini marshmallows, chocolate shavings and crushed candy canes over the top.\"}, {\"@type\": \"HowToStep\", \"text\": \"Serve at once with graham crackers, pretzels, cookies and strawberries for dipping. Chill 30 minutes first if you want a firmer scoop.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"210 kcal\", \"proteinContent\": \"2 g\"}}",
+  "card": {
+   "title": "Hot Chocolate Dip",
+   "desc": "The viral no-bake hot chocolate dip: whipped topping and marshmallow creme folded with hot cocoa mix into a fluffy, scoopable dip that tastes like a mug of cocoa - three ingredients, 10 minutes, no stove.",
+   "total": "10 mins",
+   "serves": "10 servings",
+   "cal": "210 kcal"
+  }
+ },
+ {
   "slug": "gooey-canned-cinnamon-rolls",
   "title_tag": "Gooey Canned Cinnamon Rolls | The Speedy Spoon",
   "meta_description": "The viral canned cinnamon roll hack: refrigerated rolls baked in a heavy cream bath under cinnamon brown-sugar butter, so they come out soft, gooey and homemade-tasting in 40 minutes - no dough, no rising.",
