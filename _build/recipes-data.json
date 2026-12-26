@@ -1,5 +1,65 @@
 [
  {
+  "slug": "nutella-christmas-tree-puffs",
+  "title_tag": "Nutella Christmas Tree Puffs | The Speedy Spoon",
+  "meta_description": "Nutella Christmas tree puffs: two sheets of puff pastry sandwiched with chocolate hazelnut spread, cut into little trees with a cookie cutter and baked until flaky and golden - four ingredients, 30 minutes, dusted with powdered sugar snow.",
+  "category": "Breakfast Ideas",
+  "h1": "Nutella Christmas Tree Puffs",
+  "lede": "Nutella Christmas tree puffs: two sheets of puff pastry sandwiched with chocolate hazelnut spread, cut into little trees with a cookie cutter and baked until flaky and golden - four ingredients, 30 minutes, dusted with powdered sugar snow.",
+  "image": "assets/nutella-christmas-tree-puffs.jpg",
+  "facts": [
+   [
+    "15 mins",
+    "Prep"
+   ],
+   [
+    "15 mins",
+    "Cook"
+   ],
+   [
+    "30 mins",
+    "Total"
+   ],
+   [
+    "24 puffs",
+    "Serves"
+   ],
+   [
+    "150 kcal",
+    "Calories"
+   ],
+   [
+    "2g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "1 box (17.3 oz) frozen puff pastry, thawed (2 sheets)",
+   "3/4 cup chocolate hazelnut spread",
+   "1 large egg, beaten",
+   "1 tbsp milk",
+   "2 tbsp powdered sugar, for dusting",
+   "Flour, for dusting the counter"
+  ],
+  "steps": [
+   "Heat the oven to 350F (175C) and line a large baking sheet with parchment paper. Keep the puff pastry cold but pliable - thaw it just until it unfolds without cracking.",
+   "Unfold one pastry sheet on a lightly floured counter and spread the chocolate hazelnut spread over it in a thin, even layer, leaving a small border around the edges.",
+   "Lay the second pastry sheet on top and press gently with your palms so the layers stick without squeezing the filling out.",
+   "Cut out Christmas trees with a tree-shaped cookie cutter, pressing straight down. Gather the scraps, press them together and re-roll once to cut a few more trees.",
+   "Place the trees on the prepared sheet. Whisk the beaten egg with the milk and brush a thin layer over each puff, keeping the wash off the cut edges so the layers can rise.",
+   "Bake for 15 minutes, until puffed, flaky and deep golden. Cool 5 minutes on the pan, then dust with powdered sugar like snow and serve warm."
+  ],
+  "tip_html": "<strong>Tip:</strong> Keep the pastry cold and spread the chocolate hazelnut layer thin - cold pastry puffs into flaky layers, and a thin layer seals inside the trees instead of leaking out in the oven. Brush egg wash only on top, never on the cut edges.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Nutella Christmas Tree Puffs\", \"description\": \"Nutella Christmas tree puffs: two sheets of puff pastry sandwiched with chocolate hazelnut spread, cut into little trees with a cookie cutter and baked until flaky and golden - four ingredients, 30 minutes, dusted with powdered sugar snow.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/nutella-christmas-tree-puffs.jpg\", \"recipeCategory\": \"Breakfast Ideas\", \"prepTime\": \"PT15M\", \"cookTime\": \"PT15M\", \"totalTime\": \"PT30M\", \"recipeYield\": \"24 puffs\", \"recipeIngredient\": [\"1 box (17.3 oz) frozen puff pastry, thawed (2 sheets)\", \"3/4 cup chocolate hazelnut spread\", \"1 large egg, beaten\", \"1 tbsp milk\", \"2 tbsp powdered sugar, for dusting\", \"Flour, for dusting the counter\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Heat the oven to 350F (175C) and line a large baking sheet with parchment paper. Keep the puff pastry cold but pliable - thaw it just until it unfolds without cracking.\"}, {\"@type\": \"HowToStep\", \"text\": \"Unfold one pastry sheet on a lightly floured counter and spread the chocolate hazelnut spread over it in a thin, even layer, leaving a small border around the edges.\"}, {\"@type\": \"HowToStep\", \"text\": \"Lay the second pastry sheet on top and press gently with your palms so the layers stick without squeezing the filling out.\"}, {\"@type\": \"HowToStep\", \"text\": \"Cut out Christmas trees with a tree-shaped cookie cutter, pressing straight down. Gather the scraps, press them together and re-roll once to cut a few more trees.\"}, {\"@type\": \"HowToStep\", \"text\": \"Place the trees on the prepared sheet. Whisk the beaten egg with the milk and brush a thin layer over each puff, keeping the wash off the cut edges so the layers can rise.\"}, {\"@type\": \"HowToStep\", \"text\": \"Bake for 15 minutes, until puffed, flaky and deep golden. Cool 5 minutes on the pan, then dust with powdered sugar like snow and serve warm.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"150 kcal\", \"proteinContent\": \"2 g\"}}",
+  "card": {
+   "title": "Nutella Christmas Tree Puffs",
+   "desc": "Nutella Christmas tree puffs: two sheets of puff pastry sandwiched with chocolate hazelnut spread, cut into little trees with a cookie cutter and baked until flaky and golden - four ingredients, 30 minutes, dusted with powdered sugar snow.",
+   "total": "30 mins",
+   "serves": "24 puffs",
+   "cal": "150 kcal"
+  }
+ },
+ {
   "slug": "hot-chocolate-dip",
   "title_tag": "Hot Chocolate Dip | The Speedy Spoon",
   "meta_description": "The viral no-bake hot chocolate dip: whipped topping and marshmallow creme folded with hot cocoa mix into a fluffy, scoopable dip that tastes like a mug of cocoa - three ingredients, 10 minutes, no stove.",
