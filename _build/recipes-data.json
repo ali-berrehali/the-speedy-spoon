@@ -1,5 +1,65 @@
 [
  {
+  "slug": "chocolate-puff-pastry-croissants",
+  "title_tag": "Chocolate Puff Pastry Croissants | The Speedy Spoon",
+  "meta_description": "Chocolate puff pastry croissants: two main ingredients and five minutes of rolling - chilled puff pastry wrapped around Kinder chocolate bars, brushed with egg wash and baked until deep golden, then dusted with powdered sugar and drizzled with Nutella.",
+  "category": "Breakfast Ideas",
+  "h1": "Chocolate Puff Pastry Croissants",
+  "lede": "Chocolate puff pastry croissants: two main ingredients and five minutes of rolling - chilled puff pastry wrapped around Kinder chocolate bars, brushed with egg wash and baked until deep golden, then dusted with powdered sugar and drizzled with Nutella.",
+  "image": "assets/chocolate-puff-pastry-croissants.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "15 mins",
+    "Cook"
+   ],
+   [
+    "25 mins",
+    "Total"
+   ],
+   [
+    "6 croissants",
+    "Serves"
+   ],
+   [
+    "320 kcal",
+    "Calories"
+   ],
+   [
+    "4g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "1 sheet puff pastry (about 275 g), chilled",
+   "12 Kinder chocolate bars",
+   "1 egg yolk",
+   "1 tbsp milk",
+   "2 tbsp Nutella, warmed, for drizzling",
+   "Powdered sugar, for dusting"
+  ],
+  "steps": [
+   "Heat the oven to 425F (220C). Line a baking sheet with parchment paper. Keep the puff pastry cold until you are ready to roll - cold pastry puffs into the flakiest layers.",
+   "Unroll the puff pastry on the parchment and cut it into 6 equal rectangles. Lay 2 Kinder chocolate bars side by side on each rectangle, near the center.",
+   "Roll each rectangle up from both short ends toward the middle, so the two rolls meet in the center and the chocolate is wrapped inside. Place seam-side down on the baking sheet.",
+   "Whisk the egg yolk with the milk and brush it over every croissant for a deep golden shine.",
+   "Bake for about 15 minutes, until puffed, crisp and deep golden brown. Let them cool for 5 minutes so the chocolate settles.",
+   "Dust with powdered sugar, drizzle with warmed Nutella, and serve warm while the centers are still molten."
+  ],
+  "tip_html": "<strong>Tip:</strong> Keep the puff pastry cold and work quickly - warm pastry sticks and will not puff. No Kinder bars? Any milk chocolate bar works the same way. Serve warm for the molten center.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Chocolate Puff Pastry Croissants\", \"description\": \"Chocolate puff pastry croissants: two main ingredients and five minutes of rolling - chilled puff pastry wrapped around Kinder chocolate bars, brushed with egg wash and baked until deep golden, then dusted with powdered sugar and drizzled with Nutella.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/chocolate-puff-pastry-croissants.jpg\", \"recipeCategory\": \"Breakfast Ideas\", \"prepTime\": \"PT10M\", \"cookTime\": \"PT15M\", \"totalTime\": \"PT25M\", \"recipeYield\": \"6 croissants\", \"recipeIngredient\": [\"1 sheet puff pastry (about 275 g), chilled\", \"12 Kinder chocolate bars\", \"1 egg yolk\", \"1 tbsp milk\", \"2 tbsp Nutella, warmed, for drizzling\", \"Powdered sugar, for dusting\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Heat the oven to 425F (220C). Line a baking sheet with parchment paper. Keep the puff pastry cold until you are ready to roll - cold pastry puffs into the flakiest layers.\"}, {\"@type\": \"HowToStep\", \"text\": \"Unroll the puff pastry on the parchment and cut it into 6 equal rectangles. Lay 2 Kinder chocolate bars side by side on each rectangle, near the center.\"}, {\"@type\": \"HowToStep\", \"text\": \"Roll each rectangle up from both short ends toward the middle, so the two rolls meet in the center and the chocolate is wrapped inside. Place seam-side down on the baking sheet.\"}, {\"@type\": \"HowToStep\", \"text\": \"Whisk the egg yolk with the milk and brush it over every croissant for a deep golden shine.\"}, {\"@type\": \"HowToStep\", \"text\": \"Bake for about 15 minutes, until puffed, crisp and deep golden brown. Let them cool for 5 minutes so the chocolate settles.\"}, {\"@type\": \"HowToStep\", \"text\": \"Dust with powdered sugar, drizzle with warmed Nutella, and serve warm while the centers are still molten.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"320 kcal\", \"proteinContent\": \"4 g\"}}",
+  "card": {
+   "title": "Chocolate Puff Pastry Croissants",
+   "desc": "Chocolate puff pastry croissants: two main ingredients and five minutes of rolling - chilled puff pastry wrapped around Kinder chocolate bars, brushed with egg wash and baked until deep golden, then dusted with powdered sugar and drizzled with Nutella.",
+   "total": "25 mins",
+   "serves": "6 croissants",
+   "cal": "320 kcal"
+  }
+ },
+ {
   "slug": "christmas-sugar-cookie-bars",
   "title_tag": "Christmas Sugar Cookie Bars | The Speedy Spoon",
   "meta_description": "Christmas sugar cookie bars: soft, thick sugar-cookie bars with cream cheese in the dough, baked in one 8x8 pan - no rolling, no chilling, no cookie cutters - then spread with vanilla frosting and Christmas sprinkles.",
