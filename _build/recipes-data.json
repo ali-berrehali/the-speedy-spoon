@@ -1,5 +1,73 @@
 [
  {
+  "slug": "christmas-sugar-cookie-bars",
+  "title_tag": "Christmas Sugar Cookie Bars | The Speedy Spoon",
+  "meta_description": "Christmas sugar cookie bars: soft, thick sugar-cookie bars with cream cheese in the dough, baked in one 8x8 pan - no rolling, no chilling, no cookie cutters - then spread with vanilla frosting and Christmas sprinkles.",
+  "category": "Breakfast Ideas",
+  "h1": "Christmas Sugar Cookie Bars",
+  "lede": "Christmas sugar cookie bars: soft, thick sugar-cookie bars with cream cheese in the dough, baked in one 8x8 pan - no rolling, no chilling, no cookie cutters - then spread with vanilla frosting and Christmas sprinkles.",
+  "image": "assets/christmas-sugar-cookie-bars.jpg",
+  "facts": [
+   [
+    "15 mins",
+    "Prep"
+   ],
+   [
+    "25 mins",
+    "Cook"
+   ],
+   [
+    "55 mins",
+    "Total"
+   ],
+   [
+    "16 bars",
+    "Serves"
+   ],
+   [
+    "230 kcal",
+    "Calories"
+   ],
+   [
+    "2g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "1/2 cup unsalted butter, room temperature",
+   "2 oz cream cheese, room temperature",
+   "1 cup granulated sugar",
+   "1 large egg, room temperature",
+   "1 1/2 tsp vanilla extract",
+   "1/4 tsp almond extract",
+   "1 2/3 cups all-purpose flour, spooned and leveled",
+   "1/2 tsp baking powder",
+   "1/2 tsp salt",
+   "4 tbsp unsalted butter, room temperature, for frosting",
+   "1 1/3 cups powdered sugar",
+   "2 tbsp milk or heavy cream",
+   "1/2 tsp vanilla extract, for frosting",
+   "Christmas sprinkles, for topping"
+  ],
+  "steps": [
+   "Heat the oven to 350F (175C). Line an 8x8-inch pan with parchment paper, leaving an overhang on two sides so the bars lift out cleanly.",
+   "Beat the butter, cream cheese and granulated sugar together until smooth and combined. Add the egg, vanilla and almond extract and mix until fully combined.",
+   "In a separate bowl, whisk together the flour, baking powder and salt. Fold the dry ingredients into the wet mixture just until no dry streaks remain - do not overmix.",
+   "Spread the dough evenly into the prepared pan, smoothing the top with a spatula. Bake for 20 to 25 minutes, until the edges are set and a toothpick in the center comes out clean or with a few moist crumbs.",
+   "Let the bars cool in the pan for at least 20 minutes, until no longer warm to the touch, so the frosting stays smooth instead of melting.",
+   "For the frosting, beat the butter until creamy, then mix in the powdered sugar, milk, vanilla and a pinch of salt until smooth and spreadable. Spread over the cooled bars, cover with Christmas sprinkles, then lift out and cut into 16 bars."
+  ],
+  "tip_html": "<strong>Tip:</strong> Spoon and level the flour instead of packing it, and pull the pan when the center still looks slightly soft - the bars finish setting as they cool and stay thick and tender. Frost only once completely cool for a smooth, clean layer.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Christmas Sugar Cookie Bars\", \"description\": \"Christmas sugar cookie bars: soft, thick sugar-cookie bars with cream cheese in the dough, baked in one 8x8 pan - no rolling, no chilling, no cookie cutters - then spread with vanilla frosting and Christmas sprinkles.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/christmas-sugar-cookie-bars.jpg\", \"recipeCategory\": \"Breakfast Ideas\", \"prepTime\": \"PT15M\", \"cookTime\": \"PT25M\", \"totalTime\": \"PT55M\", \"recipeYield\": \"16 bars\", \"recipeIngredient\": [\"1/2 cup unsalted butter, room temperature\", \"2 oz cream cheese, room temperature\", \"1 cup granulated sugar\", \"1 large egg, room temperature\", \"1 1/2 tsp vanilla extract\", \"1/4 tsp almond extract\", \"1 2/3 cups all-purpose flour, spooned and leveled\", \"1/2 tsp baking powder\", \"1/2 tsp salt\", \"4 tbsp unsalted butter, room temperature, for frosting\", \"1 1/3 cups powdered sugar\", \"2 tbsp milk or heavy cream\", \"1/2 tsp vanilla extract, for frosting\", \"Christmas sprinkles, for topping\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Heat the oven to 350F (175C). Line an 8x8-inch pan with parchment paper, leaving an overhang on two sides so the bars lift out cleanly.\"}, {\"@type\": \"HowToStep\", \"text\": \"Beat the butter, cream cheese and granulated sugar together until smooth and combined. Add the egg, vanilla and almond extract and mix until fully combined.\"}, {\"@type\": \"HowToStep\", \"text\": \"In a separate bowl, whisk together the flour, baking powder and salt. Fold the dry ingredients into the wet mixture just until no dry streaks remain - do not overmix.\"}, {\"@type\": \"HowToStep\", \"text\": \"Spread the dough evenly into the prepared pan, smoothing the top with a spatula. Bake for 20 to 25 minutes, until the edges are set and a toothpick in the center comes out clean or with a few moist crumbs.\"}, {\"@type\": \"HowToStep\", \"text\": \"Let the bars cool in the pan for at least 20 minutes, until no longer warm to the touch, so the frosting stays smooth instead of melting.\"}, {\"@type\": \"HowToStep\", \"text\": \"For the frosting, beat the butter until creamy, then mix in the powdered sugar, milk, vanilla and a pinch of salt until smooth and spreadable. Spread over the cooled bars, cover with Christmas sprinkles, then lift out and cut into 16 bars.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"230 kcal\", \"proteinContent\": \"2 g\"}}",
+  "card": {
+   "title": "Christmas Sugar Cookie Bars",
+   "desc": "Christmas sugar cookie bars: soft, thick sugar-cookie bars with cream cheese in the dough, baked in one 8x8 pan - no rolling, no chilling, no cookie cutters - then spread with vanilla frosting and Christmas sprinkles.",
+   "total": "55 mins",
+   "serves": "16 bars",
+   "cal": "230 kcal"
+  }
+ },
+ {
   "slug": "nutella-christmas-tree-puffs",
   "title_tag": "Nutella Christmas Tree Puffs | The Speedy Spoon",
   "meta_description": "Nutella Christmas tree puffs: two sheets of puff pastry sandwiched with chocolate hazelnut spread, cut into little trees with a cookie cutter and baked until flaky and golden - four ingredients, 30 minutes, dusted with powdered sugar snow.",
