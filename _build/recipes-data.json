@@ -1,5 +1,71 @@
 [
  {
+  "slug": "christmas-tree-brownies",
+  "title_tag": "Christmas Tree Brownies | The Speedy Spoon",
+  "meta_description": "Christmas tree brownies: fudgy one-bowl chocolate brownies cut into triangles and piped with green buttercream branches and sprinkles - the cutest easy Christmas dessert, 12 trees in 55 minutes.",
+  "category": "Breakfast Ideas",
+  "h1": "Christmas Tree Brownies",
+  "lede": "Christmas tree brownies: fudgy one-bowl chocolate brownies cut into triangles and piped with green buttercream branches and sprinkles - the cutest easy Christmas dessert, 12 trees in 55 minutes.",
+  "image": "assets/christmas-tree-brownies.jpg",
+  "facts": [
+   [
+    "15 mins",
+    "Prep"
+   ],
+   [
+    "30 mins",
+    "Cook"
+   ],
+   [
+    "55 mins",
+    "Total"
+   ],
+   [
+    "12 trees",
+    "Serves"
+   ],
+   [
+    "290 kcal",
+    "Calories"
+   ],
+   [
+    "3g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "1/2 cup unsalted butter",
+   "1 cup granulated sugar",
+   "3/4 cup all-purpose flour",
+   "1/4 cup cocoa powder",
+   "1/2 cup chocolate chips or chunks, melted in",
+   "2 large eggs plus 1 egg yolk",
+   "1 tsp vanilla extract",
+   "1/2 tsp salt",
+   "1/3 cup chocolate chips or chunks, folded in",
+   "1 cup vanilla buttercream or store-bought vanilla icing",
+   "Green gel food coloring",
+   "Christmas sprinkles, for decorating"
+  ],
+  "steps": [
+   "Heat the oven to 350F (180C). Line an 8x8-inch pan with parchment paper, leaving an overhang on two sides.",
+   "Melt the butter in a large microwave-safe bowl. Stir in the sugar and microwave 30 seconds, stir, then microwave 60 seconds more until hot and glossy. Stir in the 1/2 cup chocolate chips until fully melted.",
+   "Whisk in the eggs, egg yolk and vanilla until smooth. Fold in the flour, cocoa powder and salt just until no dry streaks remain, then fold in the extra 1/3 cup chocolate chips.",
+   "Spread the batter evenly in the lined pan. Bake 25 to 30 minutes, until the edges are set and a toothpick in the center comes out with moist crumbs. Cool in the pan at least 15 minutes so the brownies cut cleanly.",
+   "Lift the brownie slab out and cut it into triangles: cut the square in half, then cut each half into 6 triangles, for 12 trees.",
+   "Tint the buttercream green with gel coloring and spoon it into a piping bag (a zip-top bag with the corner snipped works). Pipe zigzag branches onto each triangle, starting wide at the base and narrowing to the tip. Add Christmas sprinkles while the icing is fresh and serve."
+  ],
+  "tip_html": "<strong>Tip:</strong> Warm butter and sugar together before adding the chocolate - that glossy sugar-butter base is what gives these brownies their crackly top and fudgy center. Cool before cutting, and wipe the knife between triangles for clean tree edges.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Christmas Tree Brownies\", \"description\": \"Christmas tree brownies: fudgy one-bowl chocolate brownies cut into triangles and piped with green buttercream branches and sprinkles - the cutest easy Christmas dessert, 12 trees in 55 minutes.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/christmas-tree-brownies.jpg\", \"recipeCategory\": \"Breakfast Ideas\", \"prepTime\": \"PT15M\", \"cookTime\": \"PT30M\", \"totalTime\": \"PT55M\", \"recipeYield\": \"12 trees\", \"recipeIngredient\": [\"1/2 cup unsalted butter\", \"1 cup granulated sugar\", \"3/4 cup all-purpose flour\", \"1/4 cup cocoa powder\", \"1/2 cup chocolate chips or chunks, melted in\", \"2 large eggs plus 1 egg yolk\", \"1 tsp vanilla extract\", \"1/2 tsp salt\", \"1/3 cup chocolate chips or chunks, folded in\", \"1 cup vanilla buttercream or store-bought vanilla icing\", \"Green gel food coloring\", \"Christmas sprinkles, for decorating\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Heat the oven to 350F (180C). Line an 8x8-inch pan with parchment paper, leaving an overhang on two sides.\"}, {\"@type\": \"HowToStep\", \"text\": \"Melt the butter in a large microwave-safe bowl. Stir in the sugar and microwave 30 seconds, stir, then microwave 60 seconds more until hot and glossy. Stir in the 1/2 cup chocolate chips until fully melted.\"}, {\"@type\": \"HowToStep\", \"text\": \"Whisk in the eggs, egg yolk and vanilla until smooth. Fold in the flour, cocoa powder and salt just until no dry streaks remain, then fold in the extra 1/3 cup chocolate chips.\"}, {\"@type\": \"HowToStep\", \"text\": \"Spread the batter evenly in the lined pan. Bake 25 to 30 minutes, until the edges are set and a toothpick in the center comes out with moist crumbs. Cool in the pan at least 15 minutes so the brownies cut cleanly.\"}, {\"@type\": \"HowToStep\", \"text\": \"Lift the brownie slab out and cut it into triangles: cut the square in half, then cut each half into 6 triangles, for 12 trees.\"}, {\"@type\": \"HowToStep\", \"text\": \"Tint the buttercream green with gel coloring and spoon it into a piping bag (a zip-top bag with the corner snipped works). Pipe zigzag branches onto each triangle, starting wide at the base and narrowing to the tip. Add Christmas sprinkles while the icing is fresh and serve.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"290 kcal\", \"proteinContent\": \"3 g\"}}",
+  "card": {
+   "title": "Christmas Tree Brownies",
+   "desc": "Christmas tree brownies: fudgy one-bowl chocolate brownies cut into triangles and piped with green buttercream branches and sprinkles - the cutest easy Christmas dessert, 12 trees in 55 minutes.",
+   "total": "55 mins",
+   "serves": "12 trees",
+   "cal": "290 kcal"
+  }
+ },
+ {
   "slug": "chocolate-puff-pastry-croissants",
   "title_tag": "Chocolate Puff Pastry Croissants | The Speedy Spoon",
   "meta_description": "Chocolate puff pastry croissants: two main ingredients and five minutes of rolling - chilled puff pastry wrapped around Kinder chocolate bars, brushed with egg wash and baked until deep golden, then dusted with powdered sugar and drizzled with Nutella.",
