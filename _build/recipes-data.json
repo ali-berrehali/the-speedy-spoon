@@ -1,5 +1,67 @@
 [
  {
+  "slug": "cinnamon-sugar-monkey-bread",
+  "title_tag": "Cinnamon Sugar Monkey Bread | The Speedy Spoon",
+  "meta_description": "Easy homemade cinnamon sugar monkey bread: canned biscuit pieces shaken in cinnamon sugar, drenched in brown-sugar butter caramel and baked in a bundt pan - the pull-apart New Year brunch bake, 12 servings in 55 minutes, no yeast and no rise.",
+  "category": "Breakfast Ideas",
+  "h1": "Cinnamon Sugar Monkey Bread",
+  "lede": "Easy homemade cinnamon sugar monkey bread: canned biscuit pieces shaken in cinnamon sugar, drenched in brown-sugar butter caramel and baked in a bundt pan - the pull-apart New Year brunch bake, 12 servings in 55 minutes, no yeast and no rise.",
+  "image": "assets/cinnamon-sugar-monkey-bread.jpg",
+  "facts": [
+   [
+    "15 mins",
+    "Prep"
+   ],
+   [
+    "35 mins",
+    "Cook"
+   ],
+   [
+    "55 mins",
+    "Total"
+   ],
+   [
+    "12 servings",
+    "Serves"
+   ],
+   [
+    "420 kcal",
+    "Calories"
+   ],
+   [
+    "5g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "2 cans (16.3 oz each) refrigerated biscuit dough",
+   "1 cup granulated sugar",
+   "2 tsp ground cinnamon",
+   "3/4 cup unsalted butter",
+   "1 cup packed brown sugar",
+   "1 tsp vanilla extract",
+   "1/4 tsp salt",
+   "1/2 cup chopped pecans (optional)"
+  ],
+  "steps": [
+   "Heat the oven to 350F (180C). Grease a 10- to 12-cup bundt pan very well with butter or nonstick spray, including the center tube and every ridge.",
+   "Stir the granulated sugar and cinnamon together in a large zip-top bag. Separate the biscuits and cut each one into quarters, for 64 pieces.",
+   "Add the biscuit pieces to the bag in batches, seal, and shake until every piece is coated in cinnamon sugar. Pile the coated pieces loosely into the bundt pan, scattering the pecans between layers if using. Sprinkle any leftover cinnamon sugar over the top.",
+   "Melt the butter in a small saucepan over medium heat. Stir in the brown sugar and salt and bring to a gentle boil, stirring, for about 1 minute until glossy. Take off the heat, stir in the vanilla, and pour the caramel slowly and evenly over the biscuit pieces.",
+   "Bake 30 to 35 minutes, until deep golden brown on top and a piece pulled from the center is cooked through with no raw dough. If the top browns too fast, tent loosely with foil.",
+   "Rest in the pan exactly 5 minutes, then place a serving plate over the pan and flip it over in one confident motion. Lift the pan off slowly and let the caramel drip down. Serve warm and pull apart with your fingers."
+  ],
+  "tip_html": "<strong>Tip:</strong> Grease every ridge of the bundt pan and rest the bread exactly 5 minutes before flipping - too short and it falls apart, too long and the caramel glues it to the pan. Serve warm so every piece pulls away soft and gooey.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Cinnamon Sugar Monkey Bread\", \"description\": \"Easy homemade cinnamon sugar monkey bread: canned biscuit pieces shaken in cinnamon sugar, drenched in brown-sugar butter caramel and baked in a bundt pan - the pull-apart New Year brunch bake, 12 servings in 55 minutes, no yeast and no rise.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/cinnamon-sugar-monkey-bread.jpg\", \"recipeCategory\": \"Breakfast Ideas\", \"prepTime\": \"PT15M\", \"cookTime\": \"PT35M\", \"totalTime\": \"PT55M\", \"recipeYield\": \"12 servings\", \"recipeIngredient\": [\"2 cans (16.3 oz each) refrigerated biscuit dough\", \"1 cup granulated sugar\", \"2 tsp ground cinnamon\", \"3/4 cup unsalted butter\", \"1 cup packed brown sugar\", \"1 tsp vanilla extract\", \"1/4 tsp salt\", \"1/2 cup chopped pecans (optional)\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Heat the oven to 350F (180C). Grease a 10- to 12-cup bundt pan very well with butter or nonstick spray, including the center tube and every ridge.\"}, {\"@type\": \"HowToStep\", \"text\": \"Stir the granulated sugar and cinnamon together in a large zip-top bag. Separate the biscuits and cut each one into quarters, for 64 pieces.\"}, {\"@type\": \"HowToStep\", \"text\": \"Add the biscuit pieces to the bag in batches, seal, and shake until every piece is coated in cinnamon sugar. Pile the coated pieces loosely into the bundt pan, scattering the pecans between layers if using. Sprinkle any leftover cinnamon sugar over the top.\"}, {\"@type\": \"HowToStep\", \"text\": \"Melt the butter in a small saucepan over medium heat. Stir in the brown sugar and salt and bring to a gentle boil, stirring, for about 1 minute until glossy. Take off the heat, stir in the vanilla, and pour the caramel slowly and evenly over the biscuit pieces.\"}, {\"@type\": \"HowToStep\", \"text\": \"Bake 30 to 35 minutes, until deep golden brown on top and a piece pulled from the center is cooked through with no raw dough. If the top browns too fast, tent loosely with foil.\"}, {\"@type\": \"HowToStep\", \"text\": \"Rest in the pan exactly 5 minutes, then place a serving plate over the pan and flip it over in one confident motion. Lift the pan off slowly and let the caramel drip down. Serve warm and pull apart with your fingers.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"420 kcal\", \"proteinContent\": \"5 g\"}}",
+  "card": {
+   "title": "Cinnamon Sugar Monkey Bread",
+   "desc": "Easy homemade cinnamon sugar monkey bread: canned biscuit pieces shaken in cinnamon sugar, drenched in brown-sugar butter caramel and baked in a bundt pan - the pull-apart New Year brunch bake, 12 servings in 55 minutes, no yeast and no rise.",
+   "total": "55 mins",
+   "serves": "12 servings",
+   "cal": "420 kcal"
+  }
+ },
+ {
   "slug": "christmas-tree-brownies",
   "title_tag": "Christmas Tree Brownies | The Speedy Spoon",
   "meta_description": "Christmas tree brownies: fudgy one-bowl chocolate brownies cut into triangles and piped with green buttercream branches and sprinkles - the cutest easy Christmas dessert, 12 trees in 55 minutes.",
