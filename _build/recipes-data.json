@@ -1,5 +1,65 @@
 [
  {
+  "slug": "cinnamon-roll-casserole",
+  "title_tag": "Cinnamon Roll Casserole | The Speedy Spoon",
+  "meta_description": "Easy homemade cinnamon roll casserole: two cans of cinnamon rolls cut in quarters, soaked in heavy cream and brown-sugar butter, baked gooey and golden - the 4-ingredient New Year brunch bake, 8 servings in 50 minutes, only 10 minutes of prep.",
+  "category": "Breakfast Ideas",
+  "h1": "Cinnamon Roll Casserole",
+  "lede": "Easy homemade cinnamon roll casserole: two cans of cinnamon rolls cut in quarters, soaked in heavy cream and brown-sugar butter, baked gooey and golden - the 4-ingredient New Year brunch bake, 8 servings in 50 minutes, only 10 minutes of prep.",
+  "image": "assets/cinnamon-roll-casserole.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "40 mins",
+    "Cook"
+   ],
+   [
+    "50 mins",
+    "Total"
+   ],
+   [
+    "8 servings",
+    "Serves"
+   ],
+   [
+    "450 kcal",
+    "Calories"
+   ],
+   [
+    "5g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "2 cans (12 oz each) refrigerated cinnamon rolls, icing saved",
+   "1/2 cup heavy whipping cream",
+   "1/4 cup unsalted butter, melted",
+   "1/2 cup packed brown sugar",
+   "1 tsp vanilla extract",
+   "1/2 cup chopped pecans (optional)"
+  ],
+  "steps": [
+   "Heat the oven to 350F (175C). Butter a 9x13-inch baking dish or a 3-quart casserole dish well.",
+   "Separate the cinnamon rolls and cut each one into quarters. Spread the pieces in the dish in one even layer, cinnamon swirls facing up.",
+   "Pour the heavy cream slowly and evenly over every piece, right into the corners, so the bottoms bake soft and gooey instead of dry.",
+   "Stir the melted butter, brown sugar and vanilla together until smooth, then drizzle it all over the top. Scatter the pecans over if using.",
+   "Cover the dish tightly with foil and bake 20 minutes, so the cream soaks in and the centers cook through.",
+   "Take off the foil and bake 20 minutes more, until the top is deep golden and a piece from the center has no wet dough. Rest 5 minutes, drizzle with the saved icing, and serve warm straight from the dish."
+  ],
+  "tip_html": "<strong>Tip:</strong> Bake it covered first, then uncovered - the foil traps steam so the cream soaks in and the middle cooks before the top gets too dark. Pour the cream over every piece, corners included, and use a wide dish so the pieces are not piled too deep.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Cinnamon Roll Casserole\", \"description\": \"Easy homemade cinnamon roll casserole: two cans of cinnamon rolls cut in quarters, soaked in heavy cream and brown-sugar butter, baked gooey and golden - the 4-ingredient New Year brunch bake, 8 servings in 50 minutes, only 10 minutes of prep.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/cinnamon-roll-casserole.jpg\", \"recipeCategory\": \"Breakfast Ideas\", \"prepTime\": \"PT10M\", \"cookTime\": \"PT40M\", \"totalTime\": \"PT50M\", \"recipeYield\": \"8 servings\", \"recipeIngredient\": [\"2 cans (12 oz each) refrigerated cinnamon rolls, icing saved\", \"1/2 cup heavy whipping cream\", \"1/4 cup unsalted butter, melted\", \"1/2 cup packed brown sugar\", \"1 tsp vanilla extract\", \"1/2 cup chopped pecans (optional)\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Heat the oven to 350F (175C). Butter a 9x13-inch baking dish or a 3-quart casserole dish well.\"}, {\"@type\": \"HowToStep\", \"text\": \"Separate the cinnamon rolls and cut each one into quarters. Spread the pieces in the dish in one even layer, cinnamon swirls facing up.\"}, {\"@type\": \"HowToStep\", \"text\": \"Pour the heavy cream slowly and evenly over every piece, right into the corners, so the bottoms bake soft and gooey instead of dry.\"}, {\"@type\": \"HowToStep\", \"text\": \"Stir the melted butter, brown sugar and vanilla together until smooth, then drizzle it all over the top. Scatter the pecans over if using.\"}, {\"@type\": \"HowToStep\", \"text\": \"Cover the dish tightly with foil and bake 20 minutes, so the cream soaks in and the centers cook through.\"}, {\"@type\": \"HowToStep\", \"text\": \"Take off the foil and bake 20 minutes more, until the top is deep golden and a piece from the center has no wet dough. Rest 5 minutes, drizzle with the saved icing, and serve warm straight from the dish.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"450 kcal\", \"proteinContent\": \"5 g\"}}",
+  "card": {
+   "title": "Cinnamon Roll Casserole",
+   "desc": "Easy homemade cinnamon roll casserole: two cans of cinnamon rolls cut in quarters, soaked in heavy cream and brown-sugar butter, baked gooey and golden - the 4-ingredient New Year brunch bake, 8 servings in 50 minutes, only 10 minutes of prep.",
+   "total": "50 mins",
+   "serves": "8 servings",
+   "cal": "450 kcal"
+  }
+ },
+ {
   "slug": "cinnamon-sugar-monkey-bread",
   "title_tag": "Cinnamon Sugar Monkey Bread | The Speedy Spoon",
   "meta_description": "Easy homemade cinnamon sugar monkey bread: canned biscuit pieces shaken in cinnamon sugar, drenched in brown-sugar butter caramel and baked in a bundt pan - the pull-apart New Year brunch bake, 12 servings in 55 minutes, no yeast and no rise.",
