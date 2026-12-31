@@ -1,5 +1,65 @@
 [
  {
+  "slug": "apple-pie-cinnamon-roll-muffins",
+  "title_tag": "Apple Pie Cinnamon Roll Muffins | The Speedy Spoon",
+  "meta_description": "Easy homemade apple pie cinnamon roll muffins: refrigerated cinnamon rolls pressed into jumbo muffin cups, filled with apple pie filling and piled with cinnamon crumble - 5 big muffins in 35 minutes, only 10 minutes of prep, perfect for a New Year brunch.",
+  "category": "Breakfast Ideas",
+  "h1": "Apple Pie Cinnamon Roll Muffins",
+  "lede": "Easy homemade apple pie cinnamon roll muffins: refrigerated cinnamon rolls pressed into jumbo muffin cups, filled with apple pie filling and piled with cinnamon crumble - 5 big muffins in 35 minutes, only 10 minutes of prep, perfect for a New Year brunch.",
+  "image": "assets/apple-pie-cinnamon-roll-muffins.jpg",
+  "facts": [
+   [
+    "10 mins",
+    "Prep"
+   ],
+   [
+    "25 mins",
+    "Cook"
+   ],
+   [
+    "35 mins",
+    "Total"
+   ],
+   [
+    "5 servings",
+    "Serves"
+   ],
+   [
+    "520 kcal",
+    "Calories"
+   ],
+   [
+    "6g protein",
+    "Protein"
+   ]
+  ],
+  "ingredients": [
+   "1 can (17.5 oz) refrigerated cinnamon rolls, 5 large rolls, icing saved",
+   "1 can (21 oz) apple pie filling",
+   "1 cup all-purpose flour",
+   "1/2 cup cold unsalted butter, cubed",
+   "1/2 cup granulated sugar",
+   "2 tbsp ground cinnamon"
+  ],
+  "steps": [
+   "Heat the oven to 350F (175C). Grease 5 cups of a jumbo muffin tin well.",
+   "Separate the cinnamon rolls. Press one roll into each greased cup, pushing the dough up the sides to make a cup with the cinnamon swirl inside.",
+   "Spoon apple pie filling into each dough cup, dividing it evenly and mounding it slightly.",
+   "Rub the cold butter into the flour, sugar and cinnamon with your fingertips until it looks like coarse crumbs.",
+   "Pile the cinnamon crumble generously over the apple filling in every cup.",
+   "Bake 20 to 25 minutes, until the crumble is deep golden and the filling bubbles at the edges. Rest 5 minutes, lift out, drizzle with the saved icing, and serve warm."
+  ],
+  "tip_html": "<strong>Tip:</strong> Keep the crumble butter cold and rub it in with fingertips, not a spoon - cold butter makes coarse crumbs that bake crisp instead of melting into paste. Grease the tin well and rest the muffins 5 minutes so the apple filling sets before lifting them out.",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@type\": \"Recipe\", \"name\": \"Apple Pie Cinnamon Roll Muffins\", \"description\": \"Easy homemade apple pie cinnamon roll muffins: refrigerated cinnamon rolls pressed into jumbo muffin cups, filled with apple pie filling and piled with cinnamon crumble - 5 big muffins in 35 minutes, only 10 minutes of prep, perfect for a New Year brunch.\", \"image\": \"https://ali-berrehali.github.io/the-speedy-spoon/assets/apple-pie-cinnamon-roll-muffins.jpg\", \"recipeCategory\": \"Breakfast Ideas\", \"prepTime\": \"PT10M\", \"cookTime\": \"PT25M\", \"totalTime\": \"PT35M\", \"recipeYield\": \"5 servings\", \"recipeIngredient\": [\"1 can (17.5 oz) refrigerated cinnamon rolls, 5 large rolls, icing saved\", \"1 can (21 oz) apple pie filling\", \"1 cup all-purpose flour\", \"1/2 cup cold unsalted butter, cubed\", \"1/2 cup granulated sugar\", \"2 tbsp ground cinnamon\"], \"recipeInstructions\": [{\"@type\": \"HowToStep\", \"text\": \"Heat the oven to 350F (175C). Grease 5 cups of a jumbo muffin tin well.\"}, {\"@type\": \"HowToStep\", \"text\": \"Separate the cinnamon rolls. Press one roll into each greased cup, pushing the dough up the sides to make a cup with the cinnamon swirl inside.\"}, {\"@type\": \"HowToStep\", \"text\": \"Spoon apple pie filling into each dough cup, dividing it evenly and mounding it slightly.\"}, {\"@type\": \"HowToStep\", \"text\": \"Rub the cold butter into the flour, sugar and cinnamon with your fingertips until it looks like coarse crumbs.\"}, {\"@type\": \"HowToStep\", \"text\": \"Pile the cinnamon crumble generously over the apple filling in every cup.\"}, {\"@type\": \"HowToStep\", \"text\": \"Bake 20 to 25 minutes, until the crumble is deep golden and the filling bubbles at the edges. Rest 5 minutes, lift out, drizzle with the saved icing, and serve warm.\"}], \"nutrition\": {\"@type\": \"NutritionInformation\", \"calories\": \"520 kcal\", \"proteinContent\": \"6 g\"}}",
+  "card": {
+   "title": "Apple Pie Cinnamon Roll Muffins",
+   "desc": "Easy homemade apple pie cinnamon roll muffins: refrigerated cinnamon rolls pressed into jumbo muffin cups, filled with apple pie filling and piled with cinnamon crumble - 5 big muffins in 35 minutes, only 10 minutes of prep, perfect for a New Year brunch.",
+   "total": "35 mins",
+   "serves": "5 servings",
+   "cal": "520 kcal"
+  }
+ },
+ {
   "slug": "cinnamon-roll-casserole",
   "title_tag": "Cinnamon Roll Casserole | The Speedy Spoon",
   "meta_description": "Easy homemade cinnamon roll casserole: two cans of cinnamon rolls cut in quarters, soaked in heavy cream and brown-sugar butter, baked gooey and golden - the 4-ingredient New Year brunch bake, 8 servings in 50 minutes, only 10 minutes of prep.",
